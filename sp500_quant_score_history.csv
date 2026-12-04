@@ -5623,3 +5623,58 @@ Scan Date,Ticker,Company,Sector,Overall Quant Score,Investment Score,Opportunity
 2026-12-03,TSLA,"Tesla, Inc.",Consumer Cyclical,25.6,24.0,17.4,39.7,24.2,25.1,425.0,18.87,-95.6,Tier 4 — Low Priority / Avoid,General Watchlist,10.2,0.0,12.3
 2026-12-03,TXN,Texas Instruments Incorporated,Technology,67.2,76.0,59.1,61.3,72.2,65.4,291.87,176.21,-39.6,Tier 3 — Watchlist Only,General Watchlist,66.1,50.0,61.9
 2026-12-03,TPL,Texas Pacific Land Corporation,Energy,57.2,72.1,54.7,29.8,68.4,56.2,270.69,52.32,-80.7,Tier 4 — Low Priority / Avoid,General Watchlist,51.4,27.5,48.7
+2026-12-04,TXT,Textron Inc.,Industrials,35.8,37.7,32.7,38.9,32.4,37.3,83.29,135.29,62.4,Tier 4 — Low Priority / Avoid,Recovery Candidate,36.0,12.5,30.0
+2026-12-04,TMO,Thermo Fisher Scientific Inc,Healthcare,47.5,45.8,35.1,67.7,44.4,47.3,705.92,516.27,-26.9,Tier 4 — Low Priority / Avoid,General Watchlist,39.5,25.0,37.0
+2026-12-04,TJX,"TJX Companies, Inc. (The)",Consumer Cyclical,39.4,43.6,33.8,36.7,43.2,40.3,138.83,114.28,-17.7,Tier 4 — Low Priority / Avoid,General Watchlist,35.6,0.0,27.9
+2026-12-04,TKO,"TKO Group Holdings, Inc.",Communication Services,52.5,57.8,45.7,55.9,48.5,52.8,208.37,137.16,-34.2,Tier 4 — Low Priority / Avoid,General Watchlist,47.3,12.5,40.2
+2026-12-04,TSCO,Tractor Supply Company,Consumer Cyclical,26.4,23.7,19.0,43.6,20.6,26.7,37.39,26.07,-30.3,Tier 4 — Low Priority / Avoid,General Watchlist,7.1,0.0,11.7
+2026-12-04,TT,Trane Technologies plc,Industrials,60.9,70.8,55.9,45.3,70.7,60.5,422.35,382.21,-9.5,Tier 3 — Watchlist Only,General Watchlist,57.6,25.0,50.9
+2026-12-04,TDG,Transdigm Group Incorporated,Industrials,57.9,66.8,51.7,47.8,64.5,57.4,1216.82,943.18,-22.5,Tier 4 — Low Priority / Avoid,General Watchlist,51.8,25.0,47.4
+2026-12-04,TRV,"The Travelers Companies, Inc.",Financial Services,72.6,73.9,63.1,76.4,80.8,72.6,407.72,613.33,50.4,Tier 3 — Watchlist Only,"Position Trade Candidate, Healthy Business",72.8,62.5,68.8
+2026-12-04,TRMB,Trimble Inc.,Technology,44.9,50.3,42.8,34.8,51.3,45.0,54.4,58.79,8.1,Tier 4 — Low Priority / Avoid,General Watchlist,47.3,12.5,37.9
+2026-12-04,TFC,Truist Financial Corporation,Financial Services,38.1,39.9,30.4,40.8,43.4,38.8,46.1,44.23,-4.0,Tier 4 — Low Priority / Avoid,General Watchlist,39.6,0.0,28.2
+2026-12-04,TWLO,Twilio Inc.,Technology,56.0,65.3,52.3,45.1,58.8,54.3,188.73,208.87,10.7,Tier 4 — Low Priority / Avoid,General Watchlist,52.3,15.0,44.6
+2026-12-04,TYL,"Tyler Technologies, Inc.",Technology,49.8,51.6,42.3,58.5,47.3,49.5,426.19,478.14,12.2,Tier 4 — Low Priority / Avoid,General Watchlist,47.3,37.5,44.9
+2026-12-04,TSN,"Tyson Foods, Inc.",Consumer Defensive,35.8,31.1,27.8,60.9,23.8,37.4,63.52,86.43,36.1,Tier 4 — Low Priority / Avoid,General Watchlist,33.8,15.0,28.5
+2026-12-04,USB,U.S. Bancorp,Financial Services,49.6,51.8,43.5,51.4,52.5,49.7,56.72,75.24,32.7,Tier 4 — Low Priority / Avoid,General Watchlist,48.2,0.0,36.0
+2026-12-04,UBER,"Uber Technologies, Inc.",Technology,34.4,39.7,32.4,26.7,37.3,35.0,64.56,63.37,-1.8,Tier 4 — Low Priority / Avoid,General Watchlist,38.7,0.0,27.6
+2026-12-04,UDR,"UDR, Inc.",Real Estate,57.0,59.7,50.9,55.0,64.1,57.1,37.37,47.1,26.0,Tier 4 — Low Priority / Avoid,General Watchlist,44.4,2.5,38.3
+2026-12-04,ULTA,"Ulta Beauty, Inc.",Consumer Cyclical,55.3,55.6,44.8,67.9,56.4,54.0,673.89,569.11,-15.5,Tier 4 — Low Priority / Avoid,General Watchlist,41.3,27.5,41.7
+2026-12-04,UNP,Union Pacific Corporation,Industrials,62.5,66.4,52.8,65.7,67.1,62.1,302.24,291.07,-3.7,Tier 3 — Watchlist Only,General Watchlist,48.5,27.5,47.7
+2026-12-04,UAL,"United Airlines Holdings, Inc.",Industrials,27.8,28.5,27.4,33.8,19.4,27.6,106.96,290.05,171.2,Tier 4 — Low Priority / Avoid,Recovery Candidate,2.4,0.0,11.9
+2026-12-04,UPS,"United Parcel Service, Inc.",Industrials,49.7,47.7,43.4,61.3,49.1,49.4,119.1,181.77,52.6,Tier 4 — Low Priority / Avoid,General Watchlist,39.1,27.5,39.3
+2026-12-04,URI,"United Rentals, Inc.",Industrials,54.6,58.1,47.3,59.6,54.4,52.7,1137.73,893.61,-21.5,Tier 4 — Low Priority / Avoid,General Watchlist,32.5,30.0,39.7
+2026-12-04,UNH,UnitedHealth Group Incorporated,Healthcare,49.9,54.8,47.5,37.6,60.4,49.6,362.16,587.32,62.2,Tier 4 — Low Priority / Avoid,General Watchlist,49.8,12.5,40.6
+2026-12-04,UHS,"Universal Health Services, Inc.",Healthcare,34.0,33.0,30.6,42.0,30.3,34.7,178.05,300.75,68.9,Tier 4 — Low Priority / Avoid,Recovery Candidate,35.6,12.5,28.7
+2026-12-04,VLO,Valero Energy Corporation,Energy,65.2,68.9,58.2,71.0,61.7,64.8,356.38,701.44,96.8,Tier 3 — Watchlist Only,General Watchlist,65.9,62.5,64.0
+2026-12-04,VEEV,Veeva Systems Inc.,Healthcare,74.9,84.7,66.0,64.3,85.9,72.5,274.73,244.96,-10.8,Tier 3 — Watchlist Only,"Long-Term Compounder, Healthy Business",71.8,62.5,70.0
+2026-12-04,VTR,"Ventas, Inc.",Real Estate,46.1,47.5,38.9,57.5,39.3,47.0,90.74,64.5,-28.9,Tier 4 — Low Priority / Avoid,General Watchlist,30.0,15.0,31.9
+2026-12-04,VLTO,Veralto Corp,Industrials,61.9,64.5,50.0,69.1,67.2,61.5,120.33,98.67,-18.0,Tier 3 — Watchlist Only,General Watchlist,53.8,50.0,54.5
+2026-12-04,VRSN,"VeriSign, Inc.",Technology,62.4,62.8,49.6,75.2,66.4,61.7,337.42,242.54,-28.1,Tier 3 — Watchlist Only,Position Trade Candidate,45.1,40.0,48.8
+2026-12-04,VRSK,"Verisk Analytics, Inc.",Industrials,57.1,61.5,50.1,52.6,66.6,56.3,202.52,205.42,1.4,Tier 4 — Low Priority / Avoid,General Watchlist,46.0,15.0,42.0
+2026-12-04,VZ,Verizon Communications Inc.,Communication Services,49.2,48.4,42.6,57.3,50.6,49.8,48.45,59.3,22.4,Tier 4 — Low Priority / Avoid,General Watchlist,39.2,40.0,42.4
+2026-12-04,VRTX,Vertex Pharmaceuticals Incorpor,Healthcare,63.2,67.7,51.7,64.6,71.6,62.6,547.34,324.23,-40.8,Tier 3 — Watchlist Only,General Watchlist,58.1,37.5,53.6
+2026-12-04,VRT,"Vertiv Holdings, LLC",Industrials,65.0,80.2,65.6,32.2,79.4,62.2,191.54,188.85,-1.4,Tier 3 — Watchlist Only,Long-Term Compounder,59.0,40.0,57.8
+2026-12-04,VTRS,Viatris Inc.,Healthcare,51.7,47.9,43.2,72.6,45.8,51.5,20.46,51.37,151.1,Tier 4 — Low Priority / Avoid,General Watchlist,52.8,40.0,47.5
+2026-12-04,VICI,VICI Properties Inc.,Real Estate,43.0,46.1,38.8,39.9,47.2,44.3,24.68,42.28,71.3,Tier 4 — Low Priority / Avoid,General Watchlist,39.9,0.0,31.0
+2026-12-04,V,Visa Inc.,Financial Services,70.7,73.6,56.5,77.8,79.7,69.9,430.97,132.0,-69.4,Tier 3 — Watchlist Only,Position Trade Candidate,62.3,62.5,63.7
+2026-12-04,VST,Vistra Corp.,Utilities,42.0,51.1,41.6,27.4,45.1,40.4,129.05,38.07,-70.5,Tier 4 — Low Priority / Avoid,General Watchlist,20.6,0.0,24.6
+2026-12-04,VMRK,Vivmark Residential,Real Estate,49.3,53.9,43.4,53.3,43.8,50.3,66.39,57.67,-13.1,Tier 4 — Low Priority / Avoid,General Watchlist,33.1,15.0,34.8
+2026-12-04,VMC,Vulcan Materials Company (Holdi,Basic Materials,39.1,38.8,29.7,49.8,40.4,39.8,292.15,167.83,-42.6,Tier 4 — Low Priority / Avoid,General Watchlist,30.7,0.0,25.0
+2026-12-04,VYLR,Vylor Inc.,Financial Services,43.6,46.0,34.6,48.1,47.3,44.4,71.1,9.92,-86.0,Tier 4 — Low Priority / Avoid,General Watchlist,43.8,12.5,34.9
+2026-12-04,WRB,W.R. Berkley Corporation,Financial Services,58.0,59.7,50.5,59.4,64.7,58.7,76.89,94.07,22.3,Tier 4 — Low Priority / Avoid,Recovery Candidate,61.6,62.5,59.5
+2026-12-04,GWW,"W.W. Grainger, Inc.",Industrials,57.2,59.7,45.4,69.7,55.6,57.0,1480.64,914.63,-38.2,Tier 4 — Low Priority / Avoid,General Watchlist,47.3,40.0,47.9
+2026-12-04,WAB,Westinghouse Air Brake Technolo,Industrials,51.0,51.1,39.4,68.8,46.5,51.1,298.66,212.44,-28.9,Tier 4 — Low Priority / Avoid,General Watchlist,45.1,15.0,38.2
+2026-12-04,WMT,Walmart Inc.,Consumer Defensive,24.8,20.3,14.2,49.6,17.1,26.6,126.76,18.61,-85.3,Tier 4 — Low Priority / Avoid,General Watchlist,9.8,0.0,11.6
+2026-12-04,DIS,Walt Disney Company (The),Communication Services,46.2,44.7,34.5,70.4,36.6,46.1,130.03,78.35,-39.7,Tier 4 — Low Priority / Avoid,General Watchlist,41.2,27.5,37.9
+2026-12-04,WM,"Waste Management, Inc.",Industrials,47.1,47.7,37.8,59.4,44.6,47.4,244.42,204.14,-16.5,Tier 4 — Low Priority / Avoid,General Watchlist,31.3,2.5,29.1
+2026-12-04,WAT,Waters Corporation,Healthcare,36.9,34.5,26.6,63.8,23.0,37.3,486.44,77.65,-84.0,Tier 4 — Low Priority / Avoid,General Watchlist,21.1,15.0,24.2
+2026-12-04,WEC,"WEC Energy Group, Inc.",Utilities,41.7,39.6,34.0,59.7,34.0,43.0,119.32,462.91,288.0,Tier 4 — Low Priority / Avoid,General Watchlist,18.5,0.0,22.0
+2026-12-04,WFC,Wells Fargo & Company,Financial Services,42.5,45.5,34.4,42.9,48.9,42.8,80.59,76.8,-4.7,Tier 4 — Low Priority / Avoid,Recovery Candidate,43.5,12.5,34.5
+2026-12-04,WELL,Welltower Inc.,Real Estate,61.5,64.9,51.8,72.1,56.8,61.8,254.11,238.25,-6.2,Tier 3 — Watchlist Only,General Watchlist,53.8,40.0,52.4
+2026-12-04,WST,"West Pharmaceutical Services, I",Healthcare,54.6,59.0,44.0,61.1,55.9,53.4,366.83,157.59,-57.0,Tier 4 — Low Priority / Avoid,General Watchlist,50.5,27.5,45.1
+2026-12-04,WDC,Western Digital Corporation,Technology,67.3,78.6,66.0,46.4,76.7,64.5,315.64,471.47,49.4,Tier 3 — Watchlist Only,General Watchlist,58.7,40.0,58.0
+2026-12-04,WY,Weyerhaeuser Company,Real Estate,26.6,29.1,22.3,29.2,24.4,28.0,20.21,17.74,-12.2,Tier 4 — Low Priority / Avoid,General Watchlist,19.4,0.0,17.2
+2026-12-04,WSM,"Williams-Sonoma, Inc.",Consumer Cyclical,57.0,66.6,53.2,38.0,70.5,55.8,193.32,160.6,-16.9,Tier 4 — Low Priority / Avoid,General Watchlist,56.4,12.5,45.9
+2026-12-04,WMB,"Williams Companies, Inc. (The)",Energy,41.7,39.8,34.3,56.2,37.9,42.6,73.1,240.38,228.8,Tier 4 — Low Priority / Avoid,General Watchlist,19.0,0.0,22.2
+2026-12-04,WTW,Willis Towers Watson Public Lim,Financial Services,45.8,44.4,34.5,64.7,42.0,46.2,355.61,224.23,-36.9,Tier 4 — Low Priority / Avoid,General Watchlist,43.5,15.0,35.5
