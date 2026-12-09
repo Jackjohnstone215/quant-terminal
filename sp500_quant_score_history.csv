@@ -5678,12 +5678,6 @@ Scan Date,Ticker,Company,Sector,Overall Quant Score,Investment Score,Opportunity
 2026-12-04,WSM,"Williams-Sonoma, Inc.",Consumer Cyclical,57.0,66.6,53.2,38.0,70.5,55.8,193.32,160.6,-16.9,Tier 4 — Low Priority / Avoid,General Watchlist,56.4,12.5,45.9
 2026-12-04,WMB,"Williams Companies, Inc. (The)",Energy,41.7,39.8,34.3,56.2,37.9,42.6,73.1,240.38,228.8,Tier 4 — Low Priority / Avoid,General Watchlist,19.0,0.0,22.2
 2026-12-04,WTW,Willis Towers Watson Public Lim,Financial Services,45.8,44.4,34.5,64.7,42.0,46.2,355.61,224.23,-36.9,Tier 4 — Low Priority / Avoid,General Watchlist,43.5,15.0,35.5
-2026-12-08,CMS,CMS Energy Corporation,Utilities,26.6,22.4,21.3,46.6,16.0,28.5,71.67,273.72,281.9,Tier 4 — Low Priority / Avoid,General Watchlist,6.6,0.0,12.0
-2026-12-08,KO,Coca-Cola Company (The),Consumer Defensive,55.6,54.7,41.4,72.5,58.0,55.9,96.34,51.14,-46.9,Tier 4 — Low Priority / Avoid,General Watchlist,44.5,27.5,42.5
-2026-12-08,CTSH,Cognizant Technology Solutions ,Technology,54.0,57.7,48.3,52.9,57.9,53.6,63.88,110.69,73.3,Tier 4 — Low Priority / Avoid,Recovery Candidate,56.7,25.0,47.2
-2026-12-08,COHR,Coherent Corp.,Technology,35.6,40.7,30.4,40.2,29.1,34.1,238.95,126.1,-47.2,Tier 4 — Low Priority / Avoid,General Watchlist,14.7,5.0,20.1
-2026-12-08,COIN,"Coinbase Global, Inc.",Financial Services,49.6,61.7,50.3,19.8,65.1,47.6,98.55,15.8,-84.0,Tier 4 — Low Priority / Avoid,General Watchlist,51.6,15.0,42.7
-2026-12-08,CL,Colgate-Palmolive Company,Consumer Defensive,54.8,55.4,44.9,63.7,58.1,54.5,98.69,82.89,-16.0,Tier 4 — Low Priority / Avoid,General Watchlist,42.2,15.0,39.0
 2026-12-08,CMCSA,Comcast Corporation,Communication Services,45.0,44.3,40.3,50.6,46.0,45.6,25.16,50.59,101.1,Tier 4 — Low Priority / Avoid,Recovery Candidate,36.6,15.0,33.9
 2026-12-08,FIX,"Comfort Systems USA, Inc.",Industrials,63.2,76.5,63.2,37.0,73.0,61.0,1138.7,1237.03,8.6,Tier 3 — Watchlist Only,Recovery Candidate,58.4,52.5,59.8
 2026-12-08,COP,ConocoPhillips,Energy,63.2,66.5,56.1,71.7,57.3,63.3,136.01,182.23,34.0,Tier 3 — Watchlist Only,General Watchlist,64.3,62.5,62.7
@@ -5733,3 +5727,58 @@ Scan Date,Ticker,Company,Sector,Overall Quant Score,Investment Score,Opportunity
 2026-12-08,EW,Edwards Lifesciences Corporatio,Healthcare,68.0,72.4,55.3,73.0,74.0,67.7,107.88,53.95,-50.0,Tier 3 — Watchlist Only,General Watchlist,62.3,50.0,60.0
 2026-12-08,ELV,"Elevance Health, Inc.",Healthcare,52.4,57.6,49.0,42.3,61.0,52.5,384.33,717.31,86.6,Tier 4 — Low Priority / Avoid,Recovery Candidate,55.3,25.0,46.6
 2026-12-08,EME,"EMCOR Group, Inc.",Industrials,51.7,61.1,51.3,36.5,53.6,51.5,651.76,943.04,44.7,Tier 4 — Low Priority / Avoid,Recovery Candidate,52.8,37.5,49.4
+2026-12-08,CMS,CMS Energy Corporation,Utilities,25.6,22.3,21.3,42.0,16.0,27.6,70.71,268.57,279.8,Tier 4 — Low Priority / Avoid,General Watchlist,6.1,0.0,11.7
+2026-12-08,KO,Coca-Cola Company (The),Consumer Defensive,55.2,54.7,41.4,71.0,58.0,55.6,97.05,51.14,-47.3,Tier 4 — Low Priority / Avoid,General Watchlist,44.2,27.5,42.4
+2026-12-08,CTSH,Cognizant Technology Solutions ,Technology,54.3,57.7,48.3,54.1,57.9,53.8,64.3,109.57,70.4,Tier 4 — Low Priority / Avoid,Recovery Candidate,56.7,25.0,47.2
+2026-12-08,COHR,Coherent Corp.,Technology,34.3,40.5,30.2,34.6,29.1,32.9,230.5,126.1,-45.3,Tier 4 — Low Priority / Avoid,General Watchlist,14.2,5.0,19.7
+2026-12-08,COIN,"Coinbase Global, Inc.",Financial Services,49.2,61.7,50.3,17.9,65.1,47.2,98.67,15.8,-84.0,Tier 4 — Low Priority / Avoid,General Watchlist,51.6,15.0,42.6
+2026-12-08,CL,Colgate-Palmolive Company,Consumer Defensive,54.4,55.5,45.0,61.9,58.1,54.2,99.05,83.21,-16.0,Tier 4 — Low Priority / Avoid,General Watchlist,42.0,15.0,38.9
+2026-12-09,CMCSA,Comcast Corporation,Communication Services,47.5,44.6,40.6,61.4,45.9,47.9,27.31,51.46,88.4,Tier 4 — Low Priority / Avoid,General Watchlist,39.2,40.0,41.5
+2026-12-09,FIX,"Comfort Systems USA, Inc.",Industrials,62.6,76.5,63.2,34.3,73.0,60.5,1137.95,1237.03,8.7,Tier 3 — Watchlist Only,Recovery Candidate,58.5,52.5,59.8
+2026-12-09,COP,ConocoPhillips,Energy,62.7,66.4,55.9,69.6,57.3,62.8,136.75,181.46,32.7,Tier 3 — Watchlist Only,Recovery Candidate,63.9,62.5,62.4
+2026-12-09,ED,"Consolidated Edison, Inc.",Utilities,42.9,39.7,34.5,63.2,35.6,44.3,119.95,438.29,265.4,Tier 4 — Low Priority / Avoid,General Watchlist,20.8,0.0,23.1
+2026-12-09,STZ,"Constellation Brands, Inc.",Consumer Defensive,55.5,58.9,50.9,52.2,60.9,55.0,146.05,208.5,42.8,Tier 4 — Low Priority / Avoid,Recovery Candidate,41.9,15.0,40.2
+2026-12-09,CEG,Constellation Energy Corporatio,Utilities,33.5,39.8,31.7,29.5,29.5,33.3,240.12,248.54,3.5,Tier 4 — Low Priority / Avoid,General Watchlist,16.5,0.0,19.5
+2026-12-09,COO,"The Cooper Companies, Inc.",Healthcare,42.7,47.5,40.9,34.3,47.1,43.3,59.94,92.77,54.8,Tier 4 — Low Priority / Avoid,General Watchlist,40.4,0.0,31.5
+2026-12-09,CPRT,"Copart, Inc.",Industrials,57.3,67.9,53.2,33.4,75.6,56.6,29.68,29.25,-1.5,Tier 4 — Low Priority / Avoid,General Watchlist,60.9,25.0,50.8
+2026-12-09,GLW,Corning Incorporated,Technology,43.4,52.3,41.1,31.8,45.9,42.3,106.85,26.21,-75.5,Tier 4 — Low Priority / Avoid,General Watchlist,22.1,0.0,25.5
+2026-12-09,CPAY,"Corpay, Inc.",Technology,73.6,76.7,66.2,76.0,77.6,71.7,462.34,675.9,46.2,Tier 3 — Watchlist Only,Position Trade Candidate,60.8,52.5,62.8
+2026-12-09,CSGP,"CoStar Group, Inc.",Real Estate,43.3,48.4,38.2,41.8,43.7,43.3,34.59,24.11,-30.3,Tier 4 — Low Priority / Avoid,General Watchlist,42.3,0.0,31.9
+2026-12-09,COST,Costco Wholesale Corporation,Consumer Defensive,40.1,38.2,27.6,63.6,32.7,41.2,1085.86,430.6,-60.3,Tier 4 — Low Priority / Avoid,General Watchlist,26.7,27.5,30.4
+2026-12-09,CRH,CRH PLC,Basic Materials,33.2,36.9,29.1,29.3,37.4,33.7,92.68,76.27,-17.7,Tier 4 — Low Priority / Avoid,General Watchlist,32.9,2.5,25.3
+2026-12-09,CRWD,"CrowdStrike Holdings, Inc.",Technology,60.6,63.3,50.2,74.2,55.5,59.2,257.23,31.67,-87.7,Tier 3 — Watchlist Only,General Watchlist,56.8,50.0,55.1
+2026-12-09,CCI,Crown Castle Inc.,Real Estate,43.2,46.1,37.3,40.3,50.7,43.3,85.16,45.94,-46.1,Tier 4 — Low Priority / Avoid,General Watchlist,26.5,2.5,26.6
+2026-12-09,CSX,CSX Corporation,Industrials,60.7,64.5,50.7,65.7,63.8,60.0,50.78,35.59,-29.9,Tier 3 — Watchlist Only,General Watchlist,45.8,27.5,46.0
+2026-12-09,CMI,Cummins Inc.,Industrials,38.1,46.6,37.1,25.1,40.1,38.3,437.0,452.64,3.6,Tier 4 — Low Priority / Avoid,General Watchlist,39.3,12.5,32.8
+2026-12-09,CVS,CVS Health Corporation,Healthcare,34.8,36.3,33.0,35.6,32.6,36.3,83.31,223.79,168.6,Tier 4 — Low Priority / Avoid,Recovery Candidate,25.8,2.5,23.7
+2026-12-09,DHR,Danaher Corporation,Healthcare,58.2,61.5,47.7,64.1,61.6,57.7,235.62,181.93,-22.8,Tier 4 — Low Priority / Avoid,General Watchlist,49.5,25.0,45.5
+2026-12-09,DRI,"Darden Restaurants, Inc.",Consumer Cyclical,31.1,24.5,19.7,64.5,18.4,31.9,239.6,198.41,-17.2,Tier 4 — Low Priority / Avoid,General Watchlist,11.7,5.0,15.5
+2026-12-09,DDOG,"Datadog, Inc.",Technology,53.7,65.4,51.6,38.4,55.5,52.0,188.88,44.64,-76.4,Tier 4 — Low Priority / Avoid,General Watchlist,45.1,15.0,41.6
+2026-12-09,DVA,DaVita Inc.,Healthcare,37.3,39.6,36.3,37.5,33.9,37.4,159.78,397.9,149.0,Tier 4 — Low Priority / Avoid,Recovery Candidate,28.1,2.5,25.5
+2026-12-09,DECK,Deckers Outdoor Corporation,Consumer Cyclical,65.3,79.1,66.3,27.6,87.1,63.9,75.75,151.77,100.4,Tier 3 — Watchlist Only,"Recovery Candidate, Healthy Business",71.4,50.0,64.9
+2026-12-09,DE,Deere & Company,Industrials,35.7,31.9,24.6,58.1,31.7,36.0,652.69,367.01,-43.8,Tier 4 — Low Priority / Avoid,General Watchlist,19.9,0.0,19.2
+2026-12-09,DELL,Dell Technologies Inc.,Technology,35.3,37.9,33.5,41.5,25.3,34.4,341.99,619.27,81.1,Tier 4 — Low Priority / Avoid,Recovery Candidate,17.3,0.0,20.0
+2026-12-09,DAL,"Delta Air Lines, Inc.",Industrials,31.8,32.1,30.7,40.4,21.8,32.1,79.44,132.49,66.8,Tier 4 — Low Priority / Avoid,General Watchlist,15.0,0.0,17.9
+2026-12-09,DVN,Devon Energy Corporation,Energy,35.7,38.4,30.9,43.3,27.5,37.0,43.38,45.27,4.4,Tier 4 — Low Priority / Avoid,Recovery Candidate,34.6,12.5,29.3
+2026-12-09,DXCM,"DexCom, Inc.",Healthcare,59.1,67.1,53.1,47.4,69.9,57.7,78.05,70.57,-9.6,Tier 4 — Low Priority / Avoid,General Watchlist,60.3,25.0,50.7
+2026-12-09,FANG,"Diamondback Energy, Inc.",Energy,59.0,67.6,59.1,46.3,58.2,59.3,181.09,376.46,107.9,Tier 4 — Low Priority / Avoid,Recovery Candidate,60.2,37.5,55.0
+2026-12-09,DLR,"Digital Realty Trust, Inc.",Real Estate,52.6,59.9,51.0,42.9,53.4,53.0,166.61,202.15,21.3,Tier 4 — Low Priority / Avoid,General Watchlist,38.4,15.0,38.8
+2026-12-09,DG,Dollar General Corporation,Consumer Defensive,39.1,37.1,31.0,56.4,33.5,39.4,136.71,138.4,1.2,Tier 4 — Low Priority / Avoid,General Watchlist,25.6,5.0,24.5
+2026-12-09,DLTR,"Dollar Tree, Inc.",Consumer Defensive,48.5,46.1,41.2,63.4,45.8,47.9,149.9,181.93,21.4,Tier 4 — Low Priority / Avoid,General Watchlist,34.4,27.5,36.9
+2026-12-09,D,"Dominion Energy, Inc.",Utilities,38.8,37.8,33.1,55.2,27.4,40.2,67.79,311.71,359.8,Tier 4 — Low Priority / Avoid,General Watchlist,16.4,0.0,20.5
+2026-12-09,DPZ,Domino's Pizza Inc,Consumer Cyclical,40.1,39.2,32.0,53.0,38.3,40.3,363.31,367.11,1.0,Tier 4 — Low Priority / Avoid,General Watchlist,27.6,0.0,24.4
+2026-12-09,DASH,"DoorDash, Inc.",Consumer Cyclical,65.0,76.5,65.6,41.7,73.1,63.0,174.04,225.74,29.7,Tier 3 — Watchlist Only,General Watchlist,61.9,27.5,55.5
+2026-12-09,DOV,Dover Corporation,Industrials,44.1,48.0,37.0,46.4,44.9,44.6,206.36,200.33,-2.9,Tier 4 — Low Priority / Avoid,General Watchlist,43.7,12.5,35.5
+2026-12-09,DOW,Dow Inc.,Basic Materials,31.0,32.6,29.5,38.1,20.1,31.7,28.36,56.97,100.9,Tier 4 — Low Priority / Avoid,General Watchlist,22.9,0.0,20.5
+2026-12-09,DHI,"D.R. Horton, Inc.",Consumer Cyclical,38.0,39.2,34.6,37.5,41.4,38.7,144.98,203.23,40.2,Tier 4 — Low Priority / Avoid,General Watchlist,40.9,12.5,32.4
+2026-12-09,DTE,DTE Energy Company,Utilities,27.6,25.5,23.9,41.3,18.9,29.4,136.62,201.11,47.2,Tier 4 — Low Priority / Avoid,General Watchlist,7.2,0.0,13.1
+2026-12-09,DUK,Duke Energy Corporation (Holdin,Utilities,42.1,40.0,35.0,55.9,38.8,43.4,130.67,322.73,147.0,Tier 4 — Low Priority / Avoid,General Watchlist,19.2,0.0,22.5
+2026-12-09,DD,"DuPont de Nemours, Inc.",Basic Materials,59.8,61.4,53.0,65.7,60.3,59.5,155.98,298.43,91.3,Tier 4 — Low Priority / Avoid,General Watchlist,65.0,62.5,61.4
+2026-12-09,ETN,"Eaton Corporation, PLC",Industrials,33.2,39.1,30.5,29.9,30.0,33.6,329.02,220.75,-32.9,Tier 4 — Low Priority / Avoid,General Watchlist,23.4,2.5,22.3
+2026-12-09,EBAY,eBay Inc.,Consumer Cyclical,53.9,58.9,48.1,49.4,60.4,53.2,108.15,92.07,-14.9,Tier 4 — Low Priority / Avoid,General Watchlist,42.3,15.0,39.6
+2026-12-09,ECHO,EchoStar Corporation,Communication Services,36.2,39.4,31.7,32.9,41.7,35.8,94.93,487.67,413.7,Tier 4 — Low Priority / Avoid,Recovery Candidate,32.3,15.0,29.1
+2026-12-09,ECL,Ecolab Inc.,Basic Materials,45.3,44.3,35.0,62.2,41.7,45.8,309.57,156.92,-49.3,Tier 4 — Low Priority / Avoid,General Watchlist,19.6,0.0,23.4
+2026-12-09,EIX,Edison International,Utilities,37.4,35.6,32.7,43.7,40.3,37.7,63.45,117.22,84.8,Tier 4 — Low Priority / Avoid,Recovery Candidate,16.2,5.0,21.0
+2026-12-09,EW,Edwards Lifesciences Corporatio,Healthcare,67.9,72.4,55.4,72.1,74.0,67.6,107.05,51.81,-51.6,Tier 3 — Watchlist Only,General Watchlist,62.4,50.0,60.0
+2026-12-09,ELV,"Elevance Health, Inc.",Healthcare,52.5,57.6,49.0,42.6,61.0,52.6,383.02,702.92,83.5,Tier 4 — Low Priority / Avoid,Recovery Candidate,55.4,25.0,46.6
+2026-12-09,EME,"EMCOR Group, Inc.",Industrials,51.2,61.1,51.3,34.3,53.6,51.0,648.67,941.05,45.1,Tier 4 — Low Priority / Avoid,Recovery Candidate,52.7,37.5,49.3
