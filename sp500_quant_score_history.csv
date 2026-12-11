@@ -5837,3 +5837,58 @@ Scan Date,Ticker,Company,Sector,Overall Quant Score,Investment Score,Opportunity
 2026-12-10,KMI,"Kinder Morgan, Inc.",Energy,48.0,48.6,37.8,61.7,45.1,48.6,32.91,22.78,-30.8,Tier 4 — Low Priority / Avoid,General Watchlist,32.0,2.5,29.6
 2026-12-10,KKR,KKR & Co. Inc.,Financial Services,40.5,46.0,35.6,33.0,48.6,39.6,92.89,27.91,-70.0,Tier 4 — Low Priority / Avoid,General Watchlist,32.5,0.0,27.3
 2026-12-10,KLAC,KLA Corporation,Technology,65.6,80.6,63.3,35.6,81.2,62.9,143.6,60.11,-58.1,Tier 3 — Watchlist Only,"Long-Term Compounder, Healthy Business",52.6,27.5,52.3
+2026-12-11,KHC,The Kraft Heinz Company,Consumer Defensive,45.8,44.3,40.2,54.6,46.0,46.9,25.0,43.32,73.3,Tier 4 — Low Priority / Avoid,Recovery Candidate,38.4,27.5,37.8
+2026-12-11,KR,Kroger Company (The),Consumer Defensive,37.4,34.8,32.6,51.1,31.6,38.2,67.63,105.78,56.4,Tier 4 — Low Priority / Avoid,Recovery Candidate,27.1,15.0,27.3
+2026-12-11,LHX,"L3Harris Technologies, Inc.",Industrials,51.7,57.9,49.8,40.9,56.5,52.3,265.06,480.63,81.3,Tier 4 — Low Priority / Avoid,General Watchlist,51.3,12.5,42.2
+2026-12-11,LH,Labcorp Holdings Inc.,Healthcare,37.8,32.3,24.8,71.6,24.5,38.9,378.08,344.0,-9.0,Tier 4 — Low Priority / Avoid,General Watchlist,34.4,15.0,28.6
+2026-12-11,LRCX,Lam Research Corporation,Technology,61.8,76.9,59.7,32.0,76.7,59.0,177.87,103.65,-41.7,Tier 3 — Watchlist Only,General Watchlist,56.6,27.5,52.2
+2026-12-11,LVS,Las Vegas Sands Corp.,Consumer Cyclical,46.3,53.3,48.4,21.8,61.1,46.6,36.91,57.53,55.9,Tier 4 — Low Priority / Avoid,Recovery Candidate,40.9,27.5,40.8
+2026-12-11,LDOS,"Leidos Holdings, Inc.",Technology,38.0,36.4,32.7,50.3,33.2,38.5,143.3,233.75,63.1,Tier 4 — Low Priority / Avoid,Recovery Candidate,36.3,2.5,27.6
+2026-12-11,LEN,Lennar Corporation,Consumer Cyclical,28.2,30.8,25.4,24.2,32.6,28.7,75.84,82.66,9.0,Tier 4 — Low Priority / Avoid,General Watchlist,33.3,0.0,22.8
+2026-12-11,LII,"Lennox International, Inc.",Industrials,34.6,40.8,33.3,22.6,40.6,34.5,354.55,284.03,-19.9,Tier 4 — Low Priority / Avoid,General Watchlist,16.6,0.0,20.1
+2026-12-11,LLY,Eli Lilly and Company,Healthcare,56.0,57.0,43.8,70.9,55.0,55.2,1369.98,467.23,-65.9,Tier 4 — Low Priority / Avoid,General Watchlist,44.7,30.0,43.7
+2026-12-11,LIN,Linde plc,Basic Materials,50.0,51.6,40.3,57.4,52.8,50.8,507.98,288.78,-43.2,Tier 4 — Low Priority / Avoid,General Watchlist,45.5,15.0,38.5
+2026-12-11,LYV,"Live Nation Entertainment, Inc.",Communication Services,42.6,41.5,33.2,65.2,30.4,42.2,193.38,183.15,-5.3,Tier 4 — Low Priority / Avoid,General Watchlist,18.0,17.5,26.1
+2026-12-11,LMT,Lockheed Martin Corporation,Industrials,45.4,42.8,36.5,66.2,37.6,45.6,618.35,733.17,18.6,Tier 4 — Low Priority / Avoid,General Watchlist,33.4,15.0,32.0
+2026-12-11,L,Loews Corporation,Financial Services,42.3,43.3,35.0,48.9,42.8,44.0,107.31,106.57,-0.7,Tier 4 — Low Priority / Avoid,General Watchlist,44.2,12.5,34.8
+2026-12-11,LOW,"Lowe's Companies, Inc.",Consumer Cyclical,40.0,39.5,35.6,47.7,37.3,40.8,228.39,347.83,52.3,Tier 4 — Low Priority / Avoid,General Watchlist,28.6,0.0,25.4
+2026-12-11,LULU,lululemon athletica inc.,Consumer Cyclical,47.4,54.9,48.8,22.9,62.7,47.3,94.18,227.36,141.4,Tier 4 — Low Priority / Avoid,Recovery Candidate,53.2,50.0,51.0
+2026-12-11,LITE,Lumentum Holdings Inc.,Technology,45.0,54.7,42.8,35.2,43.3,43.4,552.6,30.1,-94.6,Tier 4 — Low Priority / Avoid,General Watchlist,31.3,5.0,30.6
+2026-12-11,LYB,LyondellBasell Industries NV,Basic Materials,35.9,39.7,36.3,31.5,33.0,36.7,50.4,144.21,186.1,Tier 4 — Low Priority / Avoid,Recovery Candidate,38.2,12.5,31.4
+2026-12-11,MTB,M&T Bank Corporation,Financial Services,45.6,49.6,41.7,38.2,53.2,46.5,195.01,261.27,34.0,Tier 4 — Low Priority / Avoid,General Watchlist,46.1,12.5,37.4
+2026-12-11,MPC,Marathon Petroleum Corporation,Energy,60.3,63.5,55.0,66.4,54.9,60.1,358.23,749.3,109.2,Tier 3 — Watchlist Only,Recovery Candidate,59.8,50.0,57.0
+2026-12-11,MAR,Marriott International,Consumer Cyclical,60.4,63.0,50.4,66.8,63.8,59.4,421.29,271.61,-35.5,Tier 3 — Watchlist Only,General Watchlist,47.1,40.0,49.3
+2026-12-11,MRSH,Marsh,Financial Services,48.9,47.5,37.2,67.4,46.7,48.8,208.75,154.34,-26.1,Tier 4 — Low Priority / Avoid,General Watchlist,36.8,15.0,34.3
+2026-12-11,MLM,"Martin Marietta Materials, Inc.",Basic Materials,52.8,59.0,48.7,45.4,57.1,52.8,542.9,577.62,6.4,Tier 4 — Low Priority / Avoid,General Watchlist,37.0,15.0,37.8
+2026-12-11,MRVL,"Marvell Technology, Inc.",Technology,40.2,47.6,37.5,33.8,39.2,38.6,145.17,45.71,-68.5,Tier 4 — Low Priority / Avoid,General Watchlist,32.3,15.0,31.2
+2026-12-11,MAS,Masco Corporation,Industrials,59.4,61.1,50.3,66.4,62.6,58.5,82.6,90.34,9.4,Tier 4 — Low Priority / Avoid,General Watchlist,56.5,37.5,51.6
+2026-12-11,MA,Mastercard Incorporated,Financial Services,67.6,70.2,54.8,73.6,76.8,66.4,663.34,149.79,-77.4,Tier 3 — Watchlist Only,General Watchlist,55.1,52.5,57.6
+2026-12-11,MKC,"McCormick & Company, Incorporat",Consumer Defensive,47.0,50.9,45.0,40.7,50.4,47.6,48.12,122.96,155.5,Tier 4 — Low Priority / Avoid,Recovery Candidate,35.8,2.5,32.1
+2026-12-11,MCD,McDonald's Corporation,Consumer Cyclical,52.4,56.0,43.8,51.0,61.7,52.6,283.32,186.66,-34.1,Tier 4 — Low Priority / Avoid,General Watchlist,39.4,2.5,34.5
+2026-12-11,MCK,McKesson Corporation,Healthcare,43.5,38.2,33.2,71.2,33.8,44.2,1081.65,1771.65,63.8,Tier 4 — Low Priority / Avoid,General Watchlist,41.3,25.0,36.1
+2026-12-11,MDT,Medtronic plc.,Healthcare,59.4,64.0,53.9,54.1,66.0,59.6,89.86,140.65,56.5,Tier 4 — Low Priority / Avoid,General Watchlist,59.9,37.5,53.8
+2026-12-11,MRK,"Merck & Company, Inc.",Healthcare,52.0,51.4,42.1,64.0,53.5,52.0,139.48,139.29,-0.1,Tier 4 — Low Priority / Avoid,General Watchlist,51.3,15.0,41.0
+2026-12-11,META,"Meta Platforms, Inc.",Communication Services,58.7,65.1,48.9,57.5,64.9,57.5,649.34,166.25,-74.4,Tier 4 — Low Priority / Avoid,General Watchlist,56.6,40.0,52.3
+2026-12-11,MET,"MetLife, Inc.",Financial Services,38.1,39.1,32.3,51.3,27.7,38.8,91.56,104.42,14.1,Tier 4 — Low Priority / Avoid,General Watchlist,27.3,5.0,25.4
+2026-12-11,MTD,"Mettler-Toledo International, I",Healthcare,56.1,57.0,45.4,65.7,59.9,54.7,1665.34,1032.89,-38.0,Tier 4 — Low Priority / Avoid,General Watchlist,36.9,27.5,40.5
+2026-12-11,MGM,MGM Resorts International,Consumer Cyclical,27.8,30.6,30.2,19.7,28.7,28.1,32.96,52.27,58.6,Tier 4 — Low Priority / Avoid,General Watchlist,11.8,0.0,15.9
+2026-12-11,MCHP,Microchip Technology Incorporat,Technology,53.9,67.7,54.8,25.9,63.4,51.9,57.2,34.99,-38.8,Tier 4 — Low Priority / Avoid,General Watchlist,48.2,15.0,43.4
+2026-12-11,MU,"Micron Technology, Inc.",Technology,67.5,80.4,66.3,41.0,80.9,64.7,709.77,889.51,25.3,Tier 3 — Watchlist Only,"Long-Term Compounder, Recovery Candidate, Healthy Business",63.0,40.0,59.7
+2026-12-11,MSFT,Microsoft Corporation,Technology,48.0,52.3,38.0,51.1,52.2,47.9,441.6,12.24,-97.2,Tier 4 — Low Priority / Avoid,General Watchlist,39.3,27.5,38.7
+2026-12-11,MAA,Mid-America Apartment Communiti,Real Estate,37.5,39.7,33.9,36.5,39.7,38.9,115.04,128.07,11.3,Tier 4 — Low Priority / Avoid,General Watchlist,31.0,2.5,26.4
+2026-12-11,MRNA,"Moderna, Inc.",Healthcare,39.9,38.4,29.9,65.8,25.8,38.9,238.7,238.7,0.0,Tier 4 — Low Priority / Avoid,General Watchlist,24.9,30.0,30.4
+2026-12-11,MDLZ,"Mondelez International, Inc.",Consumer Defensive,44.7,44.4,34.1,60.6,41.3,45.4,65.34,48.78,-25.3,Tier 4 — Low Priority / Avoid,General Watchlist,30.6,0.0,27.1
+2026-12-11,MPWR,"Monolithic Power Systems, Inc.",Technology,57.0,67.3,51.2,46.9,60.9,55.1,1289.46,295.66,-77.1,Tier 4 — Low Priority / Avoid,General Watchlist,44.4,15.0,42.0
+2026-12-11,MNST,Monster Beverage Corporation,Consumer Defensive,66.2,76.4,58.2,51.9,78.5,66.1,42.82,21.47,-49.9,Tier 3 — Watchlist Only,General Watchlist,61.0,37.5,57.0
+2026-12-11,MCO,Moody's Corporation,Financial Services,51.9,55.7,43.9,50.5,60.0,50.9,476.13,153.17,-67.8,Tier 4 — Low Priority / Avoid,General Watchlist,36.6,2.5,33.2
+2026-12-11,MS,Morgan Stanley,Financial Services,38.9,45.2,35.1,29.3,45.9,38.7,162.37,172.13,6.0,Tier 4 — Low Priority / Avoid,General Watchlist,39.7,12.5,32.6
+2026-12-11,MOS,Mosaic Company (The),Basic Materials,16.8,16.3,12.0,27.9,10.1,18.1,20.69,10.61,-48.7,Tier 4 — Low Priority / Avoid,General Watchlist,1.8,0.0,6.8
+2026-12-11,MSI,"Motorola Solutions, Inc.",Technology,56.8,56.6,45.9,70.1,58.1,56.1,544.66,322.95,-40.7,Tier 4 — Low Priority / Avoid,General Watchlist,36.8,27.5,40.7
+2026-12-11,MSCI,MSCI Inc.,Financial Services,57.1,59.7,47.3,64.0,59.2,56.4,647.19,260.31,-59.8,Tier 4 — Low Priority / Avoid,General Watchlist,38.9,15.0,38.9
+2026-12-11,NDAQ,"Nasdaq, Inc.",Financial Services,64.6,66.9,52.4,75.8,66.1,63.9,112.17,57.13,-49.1,Tier 3 — Watchlist Only,Position Trade Candidate,46.9,52.5,53.7
+2026-12-11,NTAP,"NetApp, Inc.",Technology,60.9,67.8,55.9,57.8,61.2,59.0,172.75,191.22,10.7,Tier 3 — Watchlist Only,General Watchlist,51.7,15.0,45.9
+2026-12-11,NFLX,"Netflix, Inc.",Communication Services,65.3,78.5,66.7,28.7,86.2,63.6,59.99,105.85,76.4,Tier 3 — Watchlist Only,"Recovery Candidate, Healthy Business",60.4,40.0,58.5
+2026-12-11,NEM,Newmont Corporation,Basic Materials,79.8,91.0,75.7,57.5,94.8,78.5,107.53,186.0,73.0,Tier 2 — Worth Researching,"Long-Term Compounder, Undervalued Opportunity, Recovery Candidate, Healthy Business",85.0,75.0,80.7
+2026-12-11,NWSA,News Corporation,Communication Services,48.9,54.6,42.1,46.8,51.5,49.2,26.36,21.83,-17.2,Tier 4 — Low Priority / Avoid,General Watchlist,49.4,12.5,39.6
+2026-12-11,NWS,News Corporation,Communication Services,48.2,53.9,41.5,46.0,50.8,48.6,29.58,21.83,-26.2,Tier 4 — Low Priority / Avoid,General Watchlist,48.5,12.5,39.0
+2026-12-11,NEE,"NextEra Energy, Inc.",Utilities,38.1,38.0,28.6,50.0,38.0,38.9,82.43,76.88,-6.7,Tier 4 — Low Priority / Avoid,General Watchlist,16.4,0.0,19.7
