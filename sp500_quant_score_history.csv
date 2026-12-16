@@ -5955,3 +5955,58 @@ Scan Date,Ticker,Company,Sector,Overall Quant Score,Investment Score,Opportunity
 2026-12-15,ZBRA,Zebra Technologies Corporation,Technology,49.9,53.9,45.3,53.1,46.3,48.5,304.14,322.95,6.2,Tier 4 — Low Priority / Avoid,General Watchlist,31.4,5.0,31.7
 2026-12-15,ZBH,"Zimmer Biomet Holdings, Inc.",Healthcare,50.8,48.9,44.0,62.7,49.5,51.4,106.33,178.25,67.6,Tier 4 — Low Priority / Avoid,General Watchlist,50.3,15.0,40.6
 2026-12-15,ZTS,Zoetis Inc.,Healthcare,55.6,59.8,52.6,42.5,70.3,54.6,80.36,115.85,44.2,Tier 4 — Low Priority / Avoid,Recovery Candidate,56.7,27.5,48.8
+2026-12-16,MMM,3M Company,Industrials,64.1,68.8,55.9,60.5,73.9,63.0,178.65,170.36,-4.6,Tier 3 — Watchlist Only,General Watchlist,54.4,27.5,50.6
+2026-12-16,AOS,A.O. Smith Corporation,Industrials,45.1,46.7,38.5,47.7,49.1,45.7,59.71,67.1,12.4,Tier 4 — Low Priority / Avoid,General Watchlist,45.5,0.0,33.2
+2026-12-16,ABT,Abbott Laboratories,Healthcare,37.3,37.0,29.3,51.1,32.2,38.2,104.79,101.12,-3.5,Tier 4 — Low Priority / Avoid,General Watchlist,36.0,0.0,26.4
+2026-12-16,ABBV,AbbVie Inc.,Healthcare,62.2,62.0,50.8,75.6,63.6,61.9,284.5,336.05,18.1,Tier 3 — Watchlist Only,Position Trade Candidate,49.9,40.0,50.6
+2026-12-16,ACN,Accenture plc,Technology,59.5,63.1,53.7,57.5,65.3,58.4,220.9,326.68,47.9,Tier 4 — Low Priority / Avoid,General Watchlist,62.1,50.0,57.4
+2026-12-16,ADBE,Adobe Inc.,Technology,54.5,61.6,52.2,37.8,67.1,53.5,201.28,461.06,129.1,Tier 4 — Low Priority / Avoid,Recovery Candidate,54.8,25.0,47.4
+2026-12-16,AMD,"Advanced Micro Devices, Inc.",Technology,50.4,59.0,44.4,43.4,53.6,48.4,454.45,122.18,-73.1,Tier 4 — Low Priority / Avoid,General Watchlist,40.9,15.0,37.9
+2026-12-16,AFL,AFLAC Incorporated,Financial Services,54.0,57.3,45.0,51.9,64.5,54.7,112.38,91.33,-18.7,Tier 4 — Low Priority / Avoid,General Watchlist,54.2,12.5,42.8
+2026-12-16,A,"Agilent Technologies, Inc.",Healthcare,57.3,57.7,45.0,71.8,58.1,56.4,183.41,116.01,-36.7,Tier 4 — Low Priority / Avoid,General Watchlist,50.2,50.0,51.1
+2026-12-16,APD,"Air Products and Chemicals, Inc",Basic Materials,37.1,35.8,31.4,54.1,25.9,38.3,281.89,772.66,174.1,Tier 4 — Low Priority / Avoid,General Watchlist,17.6,0.0,20.2
+2026-12-16,ABNB,"Airbnb, Inc.",Consumer Cyclical,72.2,79.0,62.1,71.7,77.1,70.4,182.21,107.14,-41.2,Tier 3 — Watchlist Only,General Watchlist,68.0,75.0,70.3
+2026-12-16,AKAM,"Akamai Technologies, Inc.",Technology,26.1,24.2,19.7,43.6,17.3,26.2,110.35,67.1,-39.2,Tier 4 — Low Priority / Avoid,General Watchlist,6.4,0.0,11.5
+2026-12-16,ALB,Albemarle Corporation,Basic Materials,55.5,68.7,60.0,22.0,67.0,54.4,78.25,124.95,59.7,Tier 4 — Low Priority / Avoid,Recovery Candidate,55.8,40.0,53.6
+2026-12-16,ARE,Alexandria Real Estate Equities,Real Estate,48.9,56.9,51.1,25.3,61.0,48.5,38.45,62.22,61.8,Tier 4 — Low Priority / Avoid,Recovery Candidate,54.7,25.0,46.0
+2026-12-16,ALGN,"Align Technology, Inc.",Healthcare,53.1,63.4,53.8,27.2,66.4,52.0,142.41,213.26,49.8,Tier 4 — Low Priority / Avoid,General Watchlist,48.5,2.5,39.8
+2026-12-16,ALLE,Allegion plc,Industrials,62.7,65.3,54.0,67.0,66.9,62.2,179.61,208.14,15.9,Tier 3 — Watchlist Only,General Watchlist,58.5,37.5,53.8
+2026-12-16,LNT,Alliant Energy Corporation,Utilities,35.5,33.3,28.8,52.5,27.4,37.0,68.86,121.0,75.7,Tier 4 — Low Priority / Avoid,General Watchlist,13.5,0.0,17.9
+2026-12-16,ALL,Allstate Corporation (The),Financial Services,57.0,57.9,50.0,59.6,62.9,57.7,244.88,588.78,140.4,Tier 4 — Low Priority / Avoid,Recovery Candidate,59.6,50.0,55.3
+2026-12-16,GOOGL,Alphabet Inc.,Communication Services,47.9,57.1,45.7,28.2,59.6,48.0,266.0,338.53,27.3,Tier 4 — Low Priority / Avoid,General Watchlist,43.5,15.0,38.7
+2026-12-16,GOOG,Alphabet Inc.,Communication Services,47.8,57.1,45.8,27.4,59.6,47.9,261.96,338.53,29.2,Tier 4 — Low Priority / Avoid,General Watchlist,43.4,15.0,38.7
+2026-12-16,MO,"Altria Group, Inc.",Consumer Defensive,64.0,64.7,55.8,68.7,69.8,64.0,74.72,102.65,37.4,Tier 3 — Watchlist Only,Recovery Candidate,53.8,40.0,53.3
+2026-12-16,AMZN,"Amazon.com, Inc.",Consumer Cyclical,38.0,38.0,29.9,47.0,39.4,38.1,250.29,252.68,1.0,Tier 4 — Low Priority / Avoid,General Watchlist,29.5,2.5,25.0
+2026-12-16,AMCR,Amcor plc,Consumer Cyclical,30.2,27.7,26.2,43.9,22.5,31.8,40.09,55.89,39.4,Tier 4 — Low Priority / Avoid,Recovery Candidate,19.4,0.0,18.3
+2026-12-16,AEE,Ameren Corporation,Utilities,38.4,36.7,32.4,50.1,35.1,39.9,104.82,253.34,141.7,Tier 4 — Low Priority / Avoid,General Watchlist,17.0,0.0,20.5
+2026-12-16,AEP,American Electric Power Company,Utilities,35.4,34.0,30.0,50.2,26.2,37.0,121.53,469.98,286.7,Tier 4 — Low Priority / Avoid,General Watchlist,14.1,0.0,18.4
+2026-12-16,AXP,American Express Company,Financial Services,47.5,55.9,43.7,33.6,55.6,47.3,289.07,252.4,-12.7,Tier 4 — Low Priority / Avoid,General Watchlist,47.0,12.5,38.8
+2026-12-16,AIG,"American International Group, I",Financial Services,63.4,72.6,59.4,49.7,69.9,63.9,73.29,82.21,12.2,Tier 3 — Watchlist Only,Recovery Candidate,66.1,50.0,61.4
+2026-12-16,AMT,American Tower Corporation (REI,Real Estate,51.0,49.8,40.8,63.4,54.0,50.5,195.61,141.45,-27.7,Tier 4 — Low Priority / Avoid,General Watchlist,32.6,27.5,37.0
+2026-12-16,AWK,"American Water Works Company, I",Utilities,39.3,34.4,26.2,66.5,33.9,40.1,152.97,107.65,-29.6,Tier 4 — Low Priority / Avoid,General Watchlist,17.2,5.0,20.7
+2026-12-16,AMP,"Ameriprise Financial, Inc.",Financial Services,58.6,67.3,53.5,44.6,68.6,58.2,455.33,444.61,-2.4,Tier 4 — Low Priority / Avoid,Recovery Candidate,62.0,37.5,54.6
+2026-12-16,AME,"AMETEK, Inc.",Industrials,55.3,60.7,47.5,55.0,57.7,55.4,230.85,190.45,-17.5,Tier 4 — Low Priority / Avoid,General Watchlist,46.4,12.5,40.9
+2026-12-16,AMGN,Amgen Inc.,Healthcare,58.1,56.4,44.8,78.4,57.1,57.4,466.91,453.65,-2.8,Tier 4 — Low Priority / Avoid,Position Trade Candidate,43.6,27.5,43.1
+2026-12-16,APH,Amphenol Corporation,Technology,63.3,73.7,57.9,48.5,72.3,61.8,73.61,47.46,-35.5,Tier 3 — Watchlist Only,General Watchlist,58.8,25.0,52.2
+2026-12-16,ADI,"Analog Devices, Inc.",Technology,64.5,77.1,60.4,44.0,74.4,63.2,339.24,258.69,-23.7,Tier 3 — Watchlist Only,General Watchlist,65.1,50.0,61.5
+2026-12-16,AON,Aon plc,Financial Services,59.1,65.8,53.2,45.4,74.3,58.3,313.34,241.52,-22.9,Tier 4 — Low Priority / Avoid,Recovery Candidate,50.5,27.5,47.9
+2026-12-16,APA,APA Corporation,Energy,74.6,81.9,70.6,66.4,78.2,73.2,38.05,144.31,279.3,Tier 3 — Watchlist Only,"Long-Term Compounder, Recovery Candidate",74.0,62.5,71.3
+2026-12-16,APO,"Apollo Global Management, Inc. ",Financial Services,33.1,39.5,31.7,20.3,39.6,33.0,106.35,13.74,-87.1,Tier 4 — Low Priority / Avoid,General Watchlist,38.3,0.0,27.1
+2026-12-16,AAPL,Apple Inc.,Technology,56.8,60.0,46.0,60.3,64.3,56.0,326.57,201.22,-38.4,Tier 4 — Low Priority / Avoid,General Watchlist,50.6,25.0,45.3
+2026-12-16,AMAT,"Applied Materials, Inc.",Technology,49.0,59.7,45.2,34.5,54.2,47.1,304.9,90.28,-70.4,Tier 4 — Low Priority / Avoid,General Watchlist,35.7,5.0,33.6
+2026-12-16,APP,Applovin Corporation,Communication Services,69.9,83.0,65.9,45.3,85.5,66.3,448.21,262.87,-41.4,Tier 3 — Watchlist Only,"Long-Term Compounder, Healthy Business",61.0,27.5,56.4
+2026-12-16,APTV,Aptiv PLC,Consumer Cyclical,38.4,44.6,39.6,21.6,46.1,38.4,34.95,134.59,285.1,Tier 4 — Low Priority / Avoid,Recovery Candidate,43.9,25.0,37.8
+2026-12-16,ACGL,Arch Capital Group Ltd.,Financial Services,60.5,63.3,54.3,56.3,70.7,61.3,99.07,251.22,153.6,Tier 3 — Watchlist Only,Recovery Candidate,64.9,62.5,62.0
+2026-12-16,ADM,Archer-Daniels-Midland Company,Consumer Defensive,27.0,28.5,24.7,34.6,16.6,29.1,60.83,274.08,350.6,Tier 4 — Low Priority / Avoid,General Watchlist,17.6,0.0,17.1
+2026-12-16,ARES,Ares Management Corporation,Financial Services,27.9,29.1,24.2,28.7,30.8,27.6,122.41,16.09,-86.9,Tier 4 — Low Priority / Avoid,General Watchlist,12.0,0.0,14.9
+2026-12-16,ANET,"Arista Networks, Inc.",Technology,72.4,80.2,63.5,68.6,79.0,69.0,204.11,75.77,-62.9,Tier 3 — Watchlist Only,Long-Term Compounder,58.0,52.5,61.3
+2026-12-16,AJG,Arthur J. Gallagher & Co.,Financial Services,53.6,55.6,43.7,67.2,48.0,53.3,275.15,86.68,-68.5,Tier 4 — Low Priority / Avoid,General Watchlist,41.7,27.5,41.6
+2026-12-16,AIZ,"Assurant, Inc.",Financial Services,58.8,60.2,51.7,65.5,58.8,59.5,296.36,384.11,29.6,Tier 4 — Low Priority / Avoid,Recovery Candidate,61.1,37.5,53.5
+2026-12-16,T,AT&T Inc.,Communication Services,40.7,40.7,37.9,44.0,40.6,41.9,22.43,42.76,90.6,Tier 4 — Low Priority / Avoid,Recovery Candidate,31.5,2.5,27.7
+2026-12-16,ATO,Atmos Energy Corporation,Utilities,40.1,40.1,33.8,48.2,38.8,41.8,160.9,507.18,215.2,Tier 4 — Low Priority / Avoid,General Watchlist,19.4,0.0,22.1
+2026-12-16,ADSK,"Autodesk, Inc.",Technology,68.1,77.2,65.0,49.4,80.8,66.4,216.81,257.7,18.9,Tier 3 — Watchlist Only,Healthy Business,59.3,27.5,55.1
+2026-12-16,ADP,"Automatic Data Processing, Inc.",Technology,58.7,58.5,49.4,70.1,60.0,58.3,304.89,386.84,26.9,Tier 4 — Low Priority / Avoid,General Watchlist,58.5,37.5,51.9
+2026-12-16,AZO,"AutoZone, Inc.",Consumer Cyclical,46.9,52.0,43.1,40.2,51.9,47.3,2927.02,3197.65,9.2,Tier 4 — Low Priority / Avoid,General Watchlist,34.7,0.0,30.9
+2026-12-16,AVY,Avery Dennison Corporation,Consumer Cyclical,55.5,58.5,51.9,50.1,62.7,55.9,171.48,244.82,42.8,Tier 4 — Low Priority / Avoid,General Watchlist,44.7,15.0,41.4
+2026-12-16,AXON,"Axon Enterprise, Inc.",Industrials,30.9,36.5,28.7,29.0,26.0,30.2,391.28,47.99,-87.7,Tier 4 — Low Priority / Avoid,General Watchlist,10.1,0.0,16.0
+2026-12-16,BKR,Baker Hughes Company,Energy,47.3,54.3,48.7,30.0,54.0,47.6,44.39,59.87,34.9,Tier 4 — Low Priority / Avoid,Recovery Candidate,50.0,15.0,41.1
