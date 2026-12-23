@@ -6230,3 +6230,58 @@ Scan Date,Ticker,Company,Sector,Overall Quant Score,Investment Score,Opportunity
 2026-12-22,RJF,"Raymond James Financial, Inc.",Financial Services,56.4,64.0,53.5,43.6,62.5,56.6,152.94,288.84,88.9,Tier 4 — Low Priority / Avoid,Recovery Candidate,56.8,25.0,49.0
 2026-12-22,RDDT,"Reddit, Inc.",Communication Services,69.0,87.1,69.1,29.2,87.8,66.0,112.72,76.52,-32.1,Tier 3 — Watchlist Only,"Long-Term Compounder, Healthy Business",65.6,52.5,65.1
 2026-12-22,O,Realty Income Corporation,Real Estate,47.2,50.9,39.2,52.9,44.8,48.2,58.93,48.74,-17.3,Tier 4 — Low Priority / Avoid,General Watchlist,29.7,2.5,29.2
+2026-12-23,REGN,"Regeneron Pharmaceuticals, Inc.",Healthcare,68.8,73.6,55.8,79.2,67.7,67.6,1042.51,885.08,-15.1,Tier 3 — Watchlist Only,Position Trade Candidate,67.0,50.0,61.8
+2026-12-23,RF,Regions Financial Corporation,Financial Services,43.2,49.4,40.5,31.6,50.5,43.8,24.27,30.52,25.7,Tier 4 — Low Priority / Avoid,Recovery Candidate,42.0,12.5,35.4
+2026-12-23,RSG,"Republic Services, Inc.",Industrials,48.2,48.7,38.5,60.2,46.7,48.8,246.11,195.74,-20.5,Tier 4 — Low Priority / Avoid,General Watchlist,29.0,2.5,28.7
+2026-12-23,RMD,ResMed Inc.,Healthcare,72.4,80.0,64.7,61.4,85.6,71.6,240.22,300.3,25.0,Tier 3 — Watchlist Only,Healthy Business,73.9,50.0,66.8
+2026-12-23,RVTY,"Revvity, Inc.",Healthcare,60.2,62.2,48.6,72.0,60.2,59.1,157.41,126.7,-19.5,Tier 3 — Watchlist Only,General Watchlist,56.4,62.5,57.7
+2026-12-23,HOOD,"Robinhood Markets, Inc.",Financial Services,46.3,55.8,45.6,21.6,63.0,43.7,75.66,41.45,-45.2,Tier 4 — Low Priority / Avoid,General Watchlist,38.7,0.0,32.5
+2026-12-23,RKT,"Rocket Companies, Inc.",Financial Services,46.8,52.4,42.4,43.0,49.5,44.4,15.32,2.66,-82.6,Tier 4 — Low Priority / Avoid,General Watchlist,26.1,0.0,27.4
+2026-12-23,ROK,"Rockwell Automation, Inc.",Industrials,48.8,56.4,44.5,35.3,59.1,48.2,400.48,339.42,-15.2,Tier 4 — Low Priority / Avoid,General Watchlist,32.5,2.5,31.5
+2026-12-23,ROIV,Roivant Sciences Ltd.,Healthcare,44.8,43.7,33.3,71.2,30.8,44.8,43.15,43.15,0.0,Tier 4 — Low Priority / Avoid,General Watchlist,37.2,40.0,39.1
+2026-12-23,ROL,"Rollins, Inc.",Consumer Cyclical,49.3,56.0,44.7,36.4,61.1,49.2,38.23,30.34,-20.6,Tier 4 — Low Priority / Avoid,General Watchlist,40.5,2.5,34.5
+2026-12-23,ROP,"Roper Technologies, Inc.",Technology,58.4,59.5,50.6,66.3,59.1,58.2,448.11,661.24,47.6,Tier 4 — Low Priority / Avoid,General Watchlist,49.1,52.5,52.6
+2026-12-23,ROST,"Ross Stores, Inc.",Consumer Cyclical,46.5,54.3,41.8,36.9,50.9,47.0,195.75,159.88,-18.3,Tier 4 — Low Priority / Avoid,General Watchlist,44.6,2.5,35.0
+2026-12-23,RCL,Royal Caribbean Cruises Ltd.,Consumer Cyclical,34.0,34.9,27.5,41.5,33.9,32.9,308.65,228.31,-26.0,Tier 4 — Low Priority / Avoid,General Watchlist,6.4,0.0,14.8
+2026-12-23,RTX,RTX Corporation,Industrials,45.4,45.9,34.5,61.5,40.9,46.2,208.91,171.07,-18.1,Tier 4 — Low Priority / Avoid,General Watchlist,40.6,12.5,34.0
+2026-12-23,SPGI,S&P Global Inc.,Financial Services,58.8,61.6,48.0,62.8,66.3,58.2,468.92,169.74,-63.8,Tier 4 — Low Priority / Avoid,General Watchlist,57.0,25.0,48.3
+2026-12-23,CRM,"Salesforce, Inc.",Technology,55.8,64.0,56.5,34.1,67.6,54.7,154.04,333.99,116.8,Tier 4 — Low Priority / Avoid,Recovery Candidate,41.6,5.0,38.9
+2026-12-23,SNDK,Sandisk Corporation,Technology,79.5,95.0,80.0,45.2,95.5,76.8,86.53,313.74,262.6,Tier 2 — Worth Researching,"Long-Term Compounder, Undervalued Opportunity, Recovery Candidate, Healthy Business",76.3,52.5,72.8
+2026-12-23,SBAC,SBA Communications Corporation,Real Estate,48.7,50.0,40.2,52.5,55.2,48.5,189.96,115.46,-39.2,Tier 4 — Low Priority / Avoid,General Watchlist,35.6,2.5,31.4
+2026-12-23,SLB,SLB Limited,Energy,38.5,40.4,31.8,44.8,37.2,39.3,46.28,36.42,-21.3,Tier 4 — Low Priority / Avoid,General Watchlist,38.7,0.0,28.2
+2026-12-23,STX,Seagate Technology Holdings PLC,Technology,60.2,70.9,56.1,45.1,67.6,57.2,602.83,285.49,-52.6,Tier 3 — Watchlist Only,General Watchlist,50.2,27.5,48.5
+2026-12-23,SRE,DBA Sempra,Utilities,34.1,36.9,26.9,37.8,34.8,35.3,79.0,65.69,-16.8,Tier 4 — Low Priority / Avoid,General Watchlist,14.3,0.0,18.0
+2026-12-23,NOW,"ServiceNow, Inc.",Technology,49.1,59.2,53.2,22.4,58.1,48.7,78.55,111.31,41.7,Tier 4 — Low Priority / Avoid,General Watchlist,54.2,12.5,43.3
+2026-12-23,SN,"SharkNinja, Inc.",Consumer Cyclical,59.0,61.5,47.4,73.8,54.4,57.6,241.68,65.34,-73.0,Tier 4 — Low Priority / Avoid,General Watchlist,43.0,52.5,50.1
+2026-12-23,SHW,Sherwin-Williams Company (The),Basic Materials,43.2,45.9,37.1,44.0,47.1,43.3,342.65,242.71,-29.2,Tier 4 — Low Priority / Avoid,General Watchlist,24.4,2.5,25.8
+2026-12-23,SPG,"Simon Property Group, Inc.",Real Estate,52.7,54.8,48.9,52.0,56.1,52.3,222.15,316.83,42.6,Tier 4 — Low Priority / Avoid,General Watchlist,39.4,15.0,38.2
+2026-12-23,SKYD,Skydance Corporation,Communication Services,38.3,43.3,40.8,25.2,42.3,37.4,8.38,39.96,376.6,Tier 4 — Low Priority / Avoid,General Watchlist,24.8,0.0,24.7
+2026-12-23,SWKS,"Skyworks Solutions, Inc.",Technology,31.1,30.6,22.9,44.5,27.9,30.7,77.92,29.69,-61.9,Tier 4 — Low Priority / Avoid,General Watchlist,22.1,5.0,20.1
+2026-12-23,SJM,The J.M. Smucker Company,Consumer Defensive,48.2,47.5,39.9,59.2,48.4,48.7,127.13,125.52,-1.3,Tier 4 — Low Priority / Avoid,Recovery Candidate,40.0,27.5,38.9
+2026-12-23,SW,Smurfit WestRock plc,Consumer Cyclical,20.2,21.6,17.3,24.5,15.5,21.5,38.09,30.17,-20.8,Tier 4 — Low Priority / Avoid,General Watchlist,22.0,0.0,15.7
+2026-12-23,SNA,Snap-On Incorporated,Industrials,63.6,72.9,59.8,40.1,82.1,64.0,348.18,434.16,24.7,Tier 3 — Watchlist Only,Healthy Business,68.2,37.5,59.1
+2026-12-23,SOLV,Solventum Corporation,Healthcare,25.1,20.7,15.1,50.6,15.5,26.5,88.13,28.19,-68.0,Tier 4 — Low Priority / Avoid,General Watchlist,1.4,0.0,8.8
+2026-12-23,SO,Southern Company (The),Utilities,41.8,41.8,36.4,50.6,38.2,43.1,93.27,372.72,299.6,Tier 4 — Low Priority / Avoid,General Watchlist,18.8,0.0,22.7
+2026-12-23,LUV,Southwest Airlines Company,Industrials,30.6,35.5,28.9,31.3,22.0,31.2,42.8,46.09,7.7,Tier 4 — Low Priority / Avoid,General Watchlist,21.0,2.5,20.5
+2026-12-23,SWK,"Stanley Black & Decker, Inc.",Industrials,51.2,51.0,45.0,60.2,50.2,50.9,100.88,167.26,65.8,Tier 4 — Low Priority / Avoid,Recovery Candidate,51.9,27.5,44.5
+2026-12-23,SBUX,Starbucks Corporation,Consumer Cyclical,34.0,32.1,24.3,53.2,28.1,34.5,105.12,42.28,-59.8,Tier 4 — Low Priority / Avoid,General Watchlist,16.9,0.0,17.9
+2026-12-23,STT,State Street Corporation,Financial Services,51.0,57.9,43.6,47.2,55.0,50.4,156.87,127.4,-18.8,Tier 4 — Low Priority / Avoid,Recovery Candidate,49.8,37.5,46.7
+2026-12-23,STLD,"Steel Dynamics, Inc.",Basic Materials,41.6,48.0,36.5,43.4,35.2,41.6,222.15,106.58,-52.0,Tier 4 — Low Priority / Avoid,General Watchlist,32.7,15.0,31.7
+2026-12-23,STE,STERIS plc (Ireland),Healthcare,49.0,50.6,39.7,58.9,47.3,49.6,250.44,255.81,2.1,Tier 4 — Low Priority / Avoid,General Watchlist,48.4,25.0,41.6
+2026-12-23,SYK,Stryker Corporation,Healthcare,46.4,52.6,41.7,36.2,55.2,47.0,294.51,287.91,-2.2,Tier 4 — Low Priority / Avoid,General Watchlist,45.4,0.0,34.5
+2026-12-23,SMCI,"Super Micro Computer, Inc.",Technology,39.4,48.2,40.8,25.0,39.5,38.1,27.13,123.45,355.0,Tier 4 — Low Priority / Avoid,Recovery Candidate,25.4,17.5,29.9
+2026-12-23,SYF,Synchrony Financial,Financial Services,42.3,48.1,41.4,24.5,56.0,42.2,63.28,102.84,62.5,Tier 4 — Low Priority / Avoid,Recovery Candidate,45.1,12.5,36.3
+2026-12-23,SNPS,"Synopsys, Inc.",Technology,47.6,56.2,46.1,31.0,55.4,47.1,418.55,311.71,-25.5,Tier 4 — Low Priority / Avoid,General Watchlist,45.5,12.5,38.7
+2026-12-23,SYY,Sysco Holdings Corporation,Consumer Defensive,34.0,34.0,28.7,42.0,31.7,35.0,78.43,86.64,10.5,Tier 4 — Low Priority / Avoid,Recovery Candidate,24.1,2.5,22.0
+2026-12-23,TMUS,"T-Mobile US, Inc.",Communication Services,54.2,60.9,54.2,37.8,63.1,53.8,169.77,327.05,92.6,Tier 4 — Low Priority / Avoid,Recovery Candidate,44.1,27.5,44.6
+2026-12-23,TROW,"T. Rowe Price Group, Inc.",Financial Services,65.8,78.1,62.8,35.5,87.0,64.9,93.56,99.8,6.7,Tier 3 — Watchlist Only,"Recovery Candidate, Healthy Business",73.6,50.0,65.2
+2026-12-23,TTWO,"Take-Two Interactive Software, ",Communication Services,32.0,34.9,26.1,33.0,34.0,33.1,210.47,82.95,-60.6,Tier 4 — Low Priority / Avoid,General Watchlist,31.4,0.0,23.4
+2026-12-23,TPR,"Tapestry, Inc.",Consumer Cyclical,57.4,67.9,56.2,34.1,70.8,55.9,122.54,122.29,-0.2,Tier 4 — Low Priority / Avoid,Recovery Candidate,38.7,30.0,44.6
+2026-12-23,TRGP,"Targa Resources, Inc.",Energy,48.4,48.5,38.4,68.5,38.5,47.9,312.7,165.73,-47.0,Tier 4 — Low Priority / Avoid,General Watchlist,24.1,17.5,30.6
+2026-12-23,TGT,Target Corporation,Consumer Defensive,43.7,42.8,36.8,59.7,35.9,43.9,159.18,197.32,24.0,Tier 4 — Low Priority / Avoid,General Watchlist,24.0,0.0,24.8
+2026-12-23,TEL,TE Connectivity plc,Technology,59.3,67.2,53.0,49.5,67.5,58.9,217.09,205.3,-5.4,Tier 4 — Low Priority / Avoid,General Watchlist,56.2,25.0,49.4
+2026-12-23,TDY,Teledyne Technologies Incorpora,Technology,51.9,54.4,40.9,63.4,49.5,52.3,668.11,550.98,-17.5,Tier 4 — Low Priority / Avoid,General Watchlist,51.3,37.5,46.7
+2026-12-23,TER,"Teradyne, Inc.",Technology,56.6,70.1,54.2,33.2,66.1,54.3,223.43,167.82,-24.9,Tier 4 — Low Priority / Avoid,General Watchlist,49.2,15.0,44.3
+2026-12-23,TSLA,"Tesla, Inc.",Consumer Cyclical,23.4,23.6,17.0,30.8,24.2,23.2,394.58,19.01,-95.2,Tier 4 — Low Priority / Avoid,General Watchlist,9.4,0.0,11.7
+2026-12-23,TXN,Texas Instruments Incorporated,Technology,67.0,77.0,59.9,57.0,73.6,65.2,291.39,170.13,-41.6,Tier 3 — Watchlist Only,General Watchlist,60.3,37.5,56.9
+2026-12-23,TPL,Texas Pacific Land Corporation,Energy,58.1,72.2,54.7,34.0,68.4,57.1,277.0,51.92,-81.3,Tier 4 — Low Priority / Avoid,General Watchlist,51.6,27.5,48.9
