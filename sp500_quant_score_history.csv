@@ -6458,3 +6458,58 @@ Scan Date,Ticker,Company,Sector,Overall Quant Score,Investment Score,Opportunity
 2026-12-29,GPN,Global Payments Inc.,Industrials,55.7,58.9,53.3,55.4,53.7,55.3,89.1,513.09,475.9,Tier 4 — Low Priority / Avoid,General Watchlist,47.3,27.5,45.6
 2026-12-29,GL,Globe Life Inc.,Financial Services,54.3,61.8,53.6,34.8,66.1,55.3,142.78,311.35,118.1,Tier 4 — Low Priority / Avoid,Recovery Candidate,55.9,15.0,45.8
 2026-12-29,GDDY,GoDaddy Inc.,Technology,54.3,57.5,50.7,52.2,57.3,53.3,105.0,234.06,122.9,Tier 4 — Low Priority / Avoid,Recovery Candidate,46.5,15.0,41.4
+2026-12-30,GS,"Goldman Sachs Group, Inc. (The)",Financial Services,52.2,63.3,49.3,32.2,62.2,51.0,803.22,783.12,-2.5,Tier 4 — Low Priority / Avoid,General Watchlist,49.1,25.0,44.8
+2026-12-30,HAL,Halliburton Company,Energy,43.9,48.1,37.6,43.9,45.8,44.1,31.3,29.29,-6.4,Tier 4 — Low Priority / Avoid,Recovery Candidate,44.3,12.5,35.7
+2026-12-30,HIG,"The Hartford Insurance Group, I",Financial Services,67.0,76.5,64.1,46.1,80.2,67.5,128.47,187.63,46.1,Tier 3 — Watchlist Only,"Recovery Candidate, Healthy Business",70.5,50.0,64.6
+2026-12-30,HAS,"Hasbro, Inc.",Consumer Cyclical,68.5,72.4,62.2,68.3,72.4,67.4,103.9,232.14,123.4,Tier 3 — Watchlist Only,General Watchlist,56.3,52.5,59.5
+2026-12-30,HCA,"HCA Healthcare, Inc.",Healthcare,33.0,28.6,22.4,59.0,24.4,33.4,512.19,393.32,-23.2,Tier 4 — Low Priority / Avoid,General Watchlist,14.5,5.0,17.6
+2026-12-30,DOC,"Healthpeak Properties, Inc.",Real Estate,60.4,64.5,56.8,57.7,61.4,60.5,20.55,41.88,103.8,Tier 3 — Watchlist Only,General Watchlist,51.8,27.5,49.0
+2026-12-30,HSIC,"Henry Schein, Inc.",Healthcare,32.8,32.3,26.6,46.4,25.1,34.2,84.78,96.6,13.9,Tier 4 — Low Priority / Avoid,General Watchlist,21.9,0.0,20.0
+2026-12-30,HSY,The Hershey Company,Consumer Defensive,57.7,64.1,52.2,47.6,67.5,57.5,175.74,185.75,5.7,Tier 4 — Low Priority / Avoid,General Watchlist,52.6,2.5,41.9
+2026-12-30,HPE,Hewlett Packard Enterprise Comp,Technology,47.2,48.0,42.7,60.7,36.1,46.0,49.44,69.03,39.6,Tier 4 — Low Priority / Avoid,General Watchlist,37.2,5.0,32.4
+2026-12-30,HLT,Hilton Worldwide Holdings Inc.,Consumer Cyclical,59.4,63.5,49.9,61.0,65.5,58.7,357.42,157.69,-55.9,Tier 4 — Low Priority / Avoid,General Watchlist,40.4,27.5,43.7
+2026-12-30,HD,"Home Depot, Inc. (The)",Consumer Cyclical,34.5,36.5,29.1,35.5,38.1,35.0,324.49,264.88,-18.4,Tier 4 — Low Priority / Avoid,General Watchlist,22.8,0.0,21.2
+2026-12-30,HONA,Honeywell Aerospace Inc.,Industrials,44.9,48.3,38.4,44.3,49.6,44.7,170.19,95.7,-43.8,Tier 4 — Low Priority / Avoid,General Watchlist,33.9,0.0,29.2
+2026-12-30,HON,Honeywell International Inc.,Industrials,58.8,61.7,53.1,53.5,69.3,59.0,233.21,546.82,134.5,Tier 4 — Low Priority / Avoid,General Watchlist,58.6,37.5,52.9
+2026-12-30,HRL,Hormel Foods Corporation,Consumer Defensive,31.5,36.0,28.9,25.1,34.0,33.0,18.55,19.6,5.7,Tier 4 — Low Priority / Avoid,General Watchlist,34.3,0.0,24.9
+2026-12-30,HST,"Host Hotels & Resorts, Inc.",Real Estate,55.2,56.8,50.0,56.5,58.6,55.2,24.17,34.96,44.6,Tier 4 — Low Priority / Avoid,Recovery Candidate,60.4,50.0,55.1
+2026-12-30,HWM,Howmet Aerospace Inc.,Industrials,62.5,72.1,56.7,50.7,69.4,61.2,245.71,120.57,-50.9,Tier 3 — Watchlist Only,General Watchlist,51.1,25.0,49.0
+2026-12-30,HPQ,HP Inc.,Technology,41.9,38.2,36.2,60.7,34.5,41.2,32.01,65.39,104.3,Tier 4 — Low Priority / Avoid,General Watchlist,24.9,17.5,28.5
+2026-12-30,HUBB,Hubbell Inc,Industrials,43.4,49.8,40.9,36.7,43.5,43.9,440.29,462.23,5.0,Tier 4 — Low Priority / Avoid,General Watchlist,30.5,0.0,28.4
+2026-12-30,HUM,Humana Inc.,Healthcare,49.7,49.8,43.2,63.7,42.1,49.5,442.23,621.43,40.5,Tier 4 — Low Priority / Avoid,General Watchlist,51.4,37.5,46.2
+2026-12-30,HBAN,Huntington Bancshares Incorpora,Financial Services,43.0,51.3,42.1,28.0,47.5,43.4,13.26,15.2,14.6,Tier 4 — Low Priority / Avoid,General Watchlist,44.2,12.5,36.6
+2026-12-30,HII,"Huntington Ingalls Industries, ",Industrials,33.4,32.4,26.4,52.1,21.7,34.3,323.12,377.75,16.9,Tier 4 — Low Priority / Avoid,General Watchlist,22.5,0.0,20.2
+2026-12-30,IBM,International Business Machines,Technology,52.4,55.2,46.2,51.4,59.0,51.7,285.59,316.81,10.9,Tier 4 — Low Priority / Avoid,General Watchlist,39.2,15.0,37.7
+2026-12-30,IEX,IDEX Corporation,Industrials,57.7,63.3,49.0,55.9,63.2,57.4,229.13,195.2,-14.8,Tier 4 — Low Priority / Avoid,General Watchlist,57.8,25.0,48.8
+2026-12-30,IDXX,"IDEXX Laboratories, Inc.",Healthcare,65.6,70.6,55.6,64.6,75.0,63.9,726.3,418.49,-42.4,Tier 3 — Watchlist Only,General Watchlist,56.8,37.5,54.2
+2026-12-30,ITW,Illinois Tool Works Inc.,Industrials,50.5,53.8,42.4,50.3,57.7,50.3,276.8,197.1,-28.8,Tier 4 — Low Priority / Avoid,General Watchlist,37.1,2.5,32.9
+2026-12-30,ILMN,"Illumina, Inc.",Healthcare,65.7,71.0,55.9,65.4,73.7,63.2,233.26,173.38,-25.7,Tier 3 — Watchlist Only,General Watchlist,52.5,40.0,53.3
+2026-12-30,INCY,Incyte Corporation,Healthcare,66.7,77.0,61.6,49.6,77.9,66.3,113.21,123.27,8.9,Tier 3 — Watchlist Only,General Watchlist,70.7,50.0,64.1
+2026-12-30,IR,Ingersoll Rand Inc.,Industrials,49.0,53.1,41.9,50.2,51.2,48.9,83.69,86.67,3.6,Tier 4 — Low Priority / Avoid,General Watchlist,46.2,0.0,35.1
+2026-12-30,PODD,Insulet Corporation,Healthcare,45.9,56.4,43.2,29.9,51.1,45.2,138.88,49.47,-64.4,Tier 4 — Low Priority / Avoid,General Watchlist,37.9,15.0,35.9
+2026-12-30,INTC,Intel Corporation,Technology,29.8,34.8,27.1,29.2,25.6,28.8,56.57,2.86,-94.9,Tier 4 — Low Priority / Avoid,General Watchlist,20.8,0.0,19.1
+2026-12-30,IBKR,"Interactive Brokers Group, Inc.",Financial Services,54.4,62.0,49.2,43.6,63.3,52.9,80.19,51.0,-36.4,Tier 4 — Low Priority / Avoid,General Watchlist,45.4,15.0,41.2
+2026-12-30,ICE,Intercontinental Exchange Inc.,Financial Services,47.1,46.2,34.7,67.1,43.0,47.3,180.95,129.83,-28.2,Tier 4 — Low Priority / Avoid,General Watchlist,24.4,5.0,26.7
+2026-12-30,IFF,International Flavors & Fragran,Basic Materials,25.4,25.1,18.6,40.1,16.7,26.9,78.42,20.64,-73.7,Tier 4 — Low Priority / Avoid,General Watchlist,17.0,0.0,15.3
+2026-12-30,IP,International Paper Company,Consumer Cyclical,39.8,45.3,40.9,23.7,48.0,40.2,29.94,75.01,150.5,Tier 4 — Low Priority / Avoid,Recovery Candidate,34.3,15.0,32.4
+2026-12-30,INTU,Intuit Inc.,Technology,64.2,74.0,63.2,41.9,76.5,63.0,275.7,485.01,75.9,Tier 3 — Watchlist Only,Recovery Candidate,67.6,50.0,62.5
+2026-12-30,ISRG,"Intuitive Surgical, Inc.",Healthcare,62.7,73.7,58.2,41.0,78.2,60.8,429.76,265.85,-38.1,Tier 3 — Watchlist Only,General Watchlist,59.3,37.5,55.4
+2026-12-30,IVZ,Invesco Ltd,Financial Services,46.3,52.1,42.8,41.2,47.6,45.9,27.76,13.96,-49.7,Tier 4 — Low Priority / Avoid,Recovery Candidate,52.0,25.0,43.0
+2026-12-30,INVH,Invitation Homes Inc.,Real Estate,44.7,46.4,40.1,46.7,45.4,45.6,27.28,35.74,31.0,Tier 4 — Low Priority / Avoid,General Watchlist,35.9,2.5,30.7
+2026-12-30,IQV,"IQVIA Holdings, Inc.",Healthcare,37.4,33.9,28.5,59.9,29.3,36.9,274.02,264.24,-3.6,Tier 4 — Low Priority / Avoid,General Watchlist,26.3,15.0,26.2
+2026-12-30,IRM,Iron Mountain Incorporated (Del,Real Estate,34.4,33.0,26.1,56.3,21.8,34.7,114.96,110.87,-3.6,Tier 4 — Low Priority / Avoid,General Watchlist,8.5,5.0,16.6
+2026-12-30,JBHT,"J.B. Hunt Transport Services, I",Industrials,43.4,51.1,41.0,33.5,45.1,43.6,224.18,192.21,-14.3,Tier 4 — Low Priority / Avoid,General Watchlist,42.1,0.0,32.5
+2026-12-30,JBL,Jabil Inc.,Technology,41.2,45.4,39.9,41.9,34.5,40.3,293.89,358.95,22.1,Tier 4 — Low Priority / Avoid,Recovery Candidate,21.3,5.0,25.3
+2026-12-30,JKHY,"Jack Henry & Associates, Inc.",Technology,56.9,63.8,52.6,45.5,65.2,57.1,154.91,185.6,19.8,Tier 4 — Low Priority / Avoid,General Watchlist,55.2,12.5,45.3
+2026-12-30,J,Jacobs Solutions Inc.,Industrials,46.7,49.3,41.2,55.4,39.0,47.1,143.87,181.31,26.0,Tier 4 — Low Priority / Avoid,General Watchlist,44.0,25.0,39.8
+2026-12-30,JNJ,Johnson & Johnson,Healthcare,45.3,46.0,34.8,54.1,48.9,46.4,257.93,221.16,-14.3,Tier 4 — Low Priority / Avoid,General Watchlist,39.8,12.5,33.8
+2026-12-30,JCI,Johnson Controls International ,Industrials,43.5,46.1,36.8,46.2,45.5,43.7,141.53,127.96,-9.6,Tier 4 — Low Priority / Avoid,General Watchlist,32.6,0.0,28.1
+2026-12-30,JPM,JP Morgan Chase & Co.,Financial Services,46.8,50.9,41.5,40.4,55.8,47.2,308.22,451.68,46.5,Tier 4 — Low Priority / Avoid,General Watchlist,45.0,12.5,37.3
+2026-12-30,KDP,Keurig Dr Pepper Inc.,Consumer Defensive,59.4,64.7,56.7,55.0,58.9,59.6,33.09,64.14,93.8,Tier 4 — Low Priority / Avoid,General Watchlist,47.0,15.0,44.1
+2026-12-30,KEY,KeyCorp,Financial Services,42.2,48.8,40.2,31.9,45.9,42.8,17.87,22.86,27.9,Tier 4 — Low Priority / Avoid,General Watchlist,40.9,0.0,31.6
+2026-12-30,KEYS,Keysight Technologies Inc.,Technology,69.5,81.4,63.7,53.5,78.0,67.9,299.63,223.45,-25.4,Tier 3 — Watchlist Only,Long-Term Compounder,69.2,50.0,64.6
+2026-12-30,KMB,Kimberly-Clark Corporation,Consumer Defensive,39.5,43.1,33.3,39.5,42.4,39.8,99.76,84.63,-15.2,Tier 4 — Low Priority / Avoid,General Watchlist,27.4,0.0,24.9
+2026-12-30,KIM,Kimco Realty Corporation (HC),Real Estate,52.1,53.5,42.9,61.8,51.7,52.5,24.81,26.45,6.6,Tier 4 — Low Priority / Avoid,General Watchlist,41.1,15.0,37.8
+2026-12-30,KMI,"Kinder Morgan, Inc.",Energy,48.3,48.6,37.7,63.2,45.0,48.8,34.04,23.15,-32.0,Tier 4 — Low Priority / Avoid,General Watchlist,32.3,2.5,29.8
+2026-12-30,KKR,KKR & Co. Inc.,Financial Services,40.8,46.0,35.5,34.1,48.6,39.8,91.36,26.05,-71.5,Tier 4 — Low Priority / Avoid,General Watchlist,32.4,0.0,27.2
+2026-12-30,KLAC,KLA Corporation,Technology,60.2,74.7,58.2,32.5,73.4,57.8,137.29,62.98,-54.1,Tier 3 — Watchlist Only,General Watchlist,53.5,27.5,50.5
