@@ -6568,3 +6568,58 @@ Scan Date,Ticker,Company,Sector,Overall Quant Score,Investment Score,Opportunity
 2026-12-31,NWS,News Corporation,Communication Services,48.2,54.0,41.5,45.7,50.9,48.5,29.69,21.85,-26.4,Tier 4 — Low Priority / Avoid,General Watchlist,48.0,12.5,38.8
 2026-12-31,NEE,"NextEra Energy, Inc.",Utilities,37.5,38.1,28.2,47.5,38.0,38.3,82.22,74.15,-9.8,Tier 4 — Low Priority / Avoid,General Watchlist,15.8,0.0,19.3
 2026-12-31,NKE,"Nike, Inc.",Consumer Cyclical,38.3,46.0,36.6,20.1,50.3,38.3,32.35,26.36,-18.5,Tier 4 — Low Priority / Avoid,General Watchlist,43.2,12.5,34.1
+2027-01-01,BAC,Bank of America Corporation,Financial Services,38.4,44.0,33.3,28.1,49.4,38.7,46.49,41.96,-9.7,Tier 4 — Low Priority / Avoid,General Watchlist,40.7,0.0,29.4
+2027-01-01,BAX,Baxter International Inc.,Healthcare,40.1,37.2,34.5,57.8,31.7,40.1,25.48,78.54,208.2,Tier 4 — Low Priority / Avoid,Recovery Candidate,34.1,27.5,33.7
+2027-01-01,BDX,"Becton, Dickinson and Company",Healthcare,58.2,56.8,49.6,74.8,53.4,58.2,211.2,307.08,45.4,Tier 4 — Low Priority / Avoid,General Watchlist,48.7,40.0,48.9
+2027-01-01,BRK-B,Berkshire Hathaway Inc. New,Financial Services,55.6,55.1,43.7,67.9,59.3,56.4,587.01,1341263.48,228390.7,Tier 4 — Low Priority / Avoid,General Watchlist,56.9,25.0,46.7
+2027-01-01,BBY,"Best Buy Co., Inc.",Consumer Cyclical,48.4,47.6,42.4,61.4,43.1,47.9,93.44,128.85,37.9,Tier 4 — Low Priority / Avoid,Recovery Candidate,48.0,25.0,41.4
+2027-01-01,BIIB,Biogen Inc.,Healthcare,44.2,40.4,30.9,75.9,31.1,44.6,302.69,149.99,-50.4,Tier 4 — Low Priority / Avoid,Position Trade Candidate,34.4,15.0,31.2
+2027-01-01,BLK,"BlackRock, Inc.",Financial Services,70.7,80.6,61.9,58.9,82.2,69.4,1104.59,567.83,-48.6,Tier 3 — Watchlist Only,"Long-Term Compounder, Healthy Business",73.6,62.5,69.1
+2027-01-01,BX,Blackstone Inc.,Financial Services,47.7,54.4,43.0,32.0,63.9,46.8,111.44,42.79,-61.6,Tier 4 — Low Priority / Avoid,General Watchlist,47.0,2.5,36.0
+2027-01-01,XYZ,"Block, Inc.",Technology,30.5,35.7,27.3,30.4,26.4,29.8,71.68,20.02,-72.1,Tier 4 — Low Priority / Avoid,General Watchlist,14.7,0.0,17.3
+2027-01-01,BE,Bloom Energy Corporation,Industrials,43.5,52.6,41.7,31.9,45.5,41.3,205.54,42.04,-79.5,Tier 4 — Low Priority / Avoid,General Watchlist,24.6,5.0,27.6
+2027-01-01,BNY,The Bank of New York Mellon Cor,Financial Services,53.3,59.4,45.2,50.6,58.4,53.2,138.68,116.75,-15.8,Tier 4 — Low Priority / Avoid,General Watchlist,53.7,37.5,48.9
+2027-01-01,BA,Boeing Company (The),Industrials,21.8,24.0,19.5,20.9,22.3,22.2,158.98,159.24,0.2,Tier 4 — Low Priority / Avoid,General Watchlist,5.5,0.0,10.6
+2027-01-01,BKNG,Booking Holdings Inc. Common St,Consumer Cyclical,56.5,66.2,56.0,28.3,76.2,55.9,145.33,181.87,25.1,Tier 4 — Low Priority / Avoid,Recovery Candidate,60.7,37.5,54.0
+2027-01-01,BSX,Boston Scientific Corporation,Healthcare,39.6,41.4,33.3,41.0,44.1,39.9,45.9,46.0,0.2,Tier 4 — Low Priority / Avoid,General Watchlist,39.3,12.5,32.0
+2027-01-01,BMY,Bristol-Myers Squibb Company,Healthcare,44.8,47.2,41.1,42.7,48.6,45.2,55.3,116.51,110.7,Tier 4 — Low Priority / Avoid,General Watchlist,44.5,2.5,33.9
+2027-01-01,AVGO,Broadcom Inc.,Technology,70.9,80.8,62.7,58.0,83.9,68.4,386.85,207.18,-46.4,Tier 3 — Watchlist Only,"Long-Term Compounder, Healthy Business",69.3,37.5,61.4
+2027-01-01,BR,"Broadridge Financial Solutions,",Technology,52.8,53.0,46.2,57.8,57.3,52.4,196.21,245.52,25.1,Tier 4 — Low Priority / Avoid,General Watchlist,43.6,27.5,42.2
+2027-01-01,BRO,"Brown & Brown, Inc.",Financial Services,54.1,57.5,50.2,49.2,60.5,54.0,72.91,116.63,60.0,Tier 4 — Low Priority / Avoid,General Watchlist,43.6,15.0,40.4
+2027-01-01,BF-B,Brown Forman Inc,Consumer Defensive,60.9,66.2,55.5,50.3,73.9,60.5,26.98,32.91,22.0,Tier 3 — Watchlist Only,General Watchlist,63.7,37.5,55.7
+2027-01-01,BG,Bunge Limited,Consumer Defensive,25.4,25.6,22.5,34.9,16.1,27.1,91.16,368.56,304.3,Tier 4 — Low Priority / Avoid,Recovery Candidate,6.8,0.0,12.4
+2027-01-01,BXP,"BXP, Inc.",Real Estate,49.4,54.6,49.5,36.4,56.5,49.3,60.77,83.42,37.3,Tier 4 — Low Priority / Avoid,General Watchlist,39.6,2.5,34.8
+2027-01-01,CHRW,"C.H. Robinson Worldwide, Inc.",Industrials,36.1,42.8,33.1,32.3,32.2,36.2,150.23,120.24,-20.0,Tier 4 — Low Priority / Avoid,General Watchlist,25.8,0.0,23.7
+2027-01-01,CDNS,"Cadence Design Systems, Inc.",Technology,52.8,65.3,51.2,27.6,64.7,52.4,268.19,132.53,-50.6,Tier 4 — Low Priority / Avoid,General Watchlist,50.6,37.5,49.2
+2027-01-01,CPT,Camden Property Trust,Real Estate,36.7,39.7,30.3,39.0,37.0,38.0,97.83,51.47,-47.4,Tier 4 — Low Priority / Avoid,General Watchlist,24.4,0.0,22.8
+2027-01-01,COF,Capital One Financial Corporati,Financial Services,40.0,47.5,37.0,26.3,48.2,40.1,166.28,164.31,-1.2,Tier 4 — Low Priority / Avoid,Recovery Candidate,42.6,12.5,34.4
+2027-01-01,CAH,"Cardinal Health, Inc.",Healthcare,45.6,41.1,35.5,71.9,35.9,46.3,280.96,531.23,89.1,Tier 4 — Low Priority / Avoid,General Watchlist,43.5,25.0,37.9
+2027-01-01,CCL,Carnival Corporation Ltd.,Consumer Cyclical,31.0,30.4,25.6,39.9,30.3,30.0,29.02,24.74,-14.7,Tier 4 — Low Priority / Avoid,Recovery Candidate,14.4,0.0,16.4
+2027-01-01,CARR,Carrier Global Corporation,Industrials,30.0,35.5,28.7,24.0,28.9,30.5,47.41,41.49,-12.5,Tier 4 — Low Priority / Avoid,General Watchlist,22.2,0.0,20.2
+2027-01-01,CVNA,Carvana Co.,Consumer Cyclical,43.2,48.6,37.5,45.8,39.6,41.3,77.39,25.23,-67.4,Tier 4 — Low Priority / Avoid,General Watchlist,26.4,5.0,27.2
+2027-01-01,CASY,"Caseys General Stores, Inc.",Consumer Cyclical,36.2,36.2,28.2,56.5,21.8,37.0,766.6,417.79,-45.5,Tier 4 — Low Priority / Avoid,General Watchlist,20.5,27.5,27.4
+2027-01-01,CAT,"Caterpillar, Inc.",Industrials,38.1,46.1,36.6,25.4,42.3,36.9,567.74,246.94,-56.5,Tier 4 — Low Priority / Avoid,General Watchlist,12.0,0.0,19.8
+2027-01-01,CBOE,"Cboe Global Markets, Inc.",Financial Services,59.4,61.0,46.0,79.4,52.4,58.9,384.87,232.78,-39.5,Tier 4 — Low Priority / Avoid,Position Trade Candidate,57.0,50.0,54.3
+2027-01-01,CBRE,CBRE Group Inc,Real Estate,31.3,33.5,25.3,38.8,26.3,31.9,135.7,103.65,-23.6,Tier 4 — Low Priority / Avoid,General Watchlist,19.8,0.0,18.9
+2027-01-01,CDW,CDW Corporation,Technology,41.3,36.9,32.3,68.5,28.9,40.5,186.96,225.8,20.8,Tier 4 — Low Priority / Avoid,General Watchlist,19.1,0.0,21.3
+2027-01-01,COR,"Cencora, Inc.",Healthcare,30.6,26.9,20.9,55.8,20.4,31.3,363.84,236.34,-35.0,Tier 4 — Low Priority / Avoid,General Watchlist,10.9,5.0,15.6
+2027-01-01,CNC,Centene Corporation,Healthcare,41.2,41.3,36.6,48.7,39.0,40.7,64.34,93.67,45.6,Tier 4 — Low Priority / Avoid,Recovery Candidate,46.1,37.5,41.2
+2027-01-01,CNP,"CenterPoint Energy, Inc (Holdin",Utilities,29.9,28.9,26.2,41.4,21.8,31.7,39.57,123.61,212.4,Tier 4 — Low Priority / Avoid,General Watchlist,9.7,0.0,15.0
+2027-01-01,CF,"CF Industries Holdings, Inc.",Basic Materials,76.4,86.4,72.2,58.3,88.6,75.5,110.03,345.93,214.4,Tier 2 — Worth Researching,"Long-Term Compounder, Recovery Candidate, Healthy Business",79.6,75.0,77.4
+2027-01-01,CRL,Charles River Laboratories Inte,Healthcare,39.7,35.7,27.9,67.9,30.5,38.7,358.59,90.34,-74.8,Tier 4 — Low Priority / Avoid,General Watchlist,23.5,5.0,23.0
+2027-01-01,SCHW,Charles Schwab Corporation (The,Financial Services,57.5,66.4,51.6,44.3,67.5,57.3,92.25,75.96,-17.7,Tier 4 — Low Priority / Avoid,Recovery Candidate,54.1,27.5,48.8
+2027-01-01,CHTR,"Charter Communications, Inc.",Communication Services,34.0,30.7,27.8,53.8,24.7,33.7,177.66,191.55,7.8,Tier 4 — Low Priority / Avoid,General Watchlist,14.0,5.0,18.4
+2027-01-01,LNG,"Cheniere Energy, Inc.",Energy,53.0,53.9,43.6,69.3,45.4,52.5,311.78,204.94,-34.3,Tier 4 — Low Priority / Avoid,General Watchlist,36.9,27.5,39.6
+2027-01-01,CVX,Chevron Corporation,Energy,64.3,66.9,54.4,75.2,60.9,64.4,215.87,240.61,11.5,Tier 3 — Watchlist Only,Position Trade Candidate,62.6,62.5,62.0
+2027-01-01,CMG,"Chipotle Mexican Grill, Inc.",Consumer Cyclical,35.5,36.3,29.9,42.5,34.4,35.0,36.7,21.11,-42.5,Tier 4 — Low Priority / Avoid,General Watchlist,11.2,0.0,17.3
+2027-01-01,CB,Chubb Limited,Financial Services,58.0,60.3,52.1,56.4,64.9,59.1,363.74,663.9,82.5,Tier 4 — Low Priority / Avoid,Recovery Candidate,59.2,50.0,55.9
+2027-01-01,CHD,"Church & Dwight Company, Inc.",Consumer Defensive,47.7,47.5,36.5,63.1,45.7,48.3,107.3,66.68,-37.9,Tier 4 — Low Priority / Avoid,General Watchlist,39.3,12.5,34.4
+2027-01-01,CIEN,Ciena Corporation,Technology,41.3,52.0,40.1,26.9,42.3,40.0,254.4,73.03,-71.3,Tier 4 — Low Priority / Avoid,General Watchlist,22.5,5.0,26.3
+2027-01-01,CI,The Cigna Group,Healthcare,36.7,37.4,33.7,38.5,36.7,38.2,264.13,727.34,175.4,Tier 4 — Low Priority / Avoid,Recovery Candidate,37.1,2.5,28.1
+2027-01-01,CINF,Cincinnati Financial Corporatio,Financial Services,59.5,64.3,53.4,50.4,71.8,60.2,179.13,220.3,23.0,Tier 4 — Low Priority / Avoid,General Watchlist,63.7,50.0,58.3
+2027-01-01,CTAS,Cintas Corporation,Industrials,59.8,62.2,48.3,67.7,64.0,59.5,225.65,126.95,-43.7,Tier 4 — Low Priority / Avoid,General Watchlist,49.6,37.5,49.1
+2027-01-01,CSCO,"Cisco Systems, Inc.",Technology,69.3,72.8,56.3,78.8,72.6,67.9,134.31,77.69,-42.2,Tier 3 — Watchlist Only,Position Trade Candidate,57.6,50.0,58.6
+2027-01-01,C,"Citigroup, Inc.",Financial Services,41.5,48.0,38.0,32.4,46.2,41.7,109.7,132.65,20.9,Tier 4 — Low Priority / Avoid,General Watchlist,41.0,0.0,31.1
+2027-01-01,CFG,"Citizens Financial Group, Inc.",Financial Services,42.7,49.9,39.6,33.2,46.0,43.0,54.69,64.0,17.0,Tier 4 — Low Priority / Avoid,General Watchlist,42.4,12.5,35.3
+2027-01-01,CLX,Clorox Company (The),Consumer Defensive,34.1,34.8,27.4,51.1,20.9,34.2,101.58,87.03,-14.3,Tier 4 — Low Priority / Avoid,General Watchlist,11.6,0.0,16.8
+2027-01-01,CME,CME Group Inc.,Financial Services,67.6,71.3,55.3,74.2,72.5,67.1,323.8,160.57,-50.4,Tier 3 — Watchlist Only,General Watchlist,64.2,50.0,60.5
